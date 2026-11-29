@@ -3,7 +3,7 @@
 import argparse
 from collections import defaultdict, Counter
 from importlib.metadata import version
-from itertools import product
+from itertools import combinations, product
 from pathlib import Path
 import re
 import sys
@@ -193,7 +193,28 @@ def checkpoint(folder, tasks, number, infer, limit=None):
     return records
 
 
-def load_chat(adapter):
+def answer_tokens(tokenizer, number):
+    """Map each valid token prefix to its allowed next tokens."""
+    transitions = defaultdict(set)
+    eos = tokenizer.eos_token_id
+    if eos is None:
+        raise ValueError("The answer decoder needs an EOS token")
+    max_length = 0
+    for size in range(1, (7 if number == 11 else 1) + 1):
+        for options in combinations("1234567", size):
+            answer = ",".join(options)
+            tokens = tuple(tokenizer.encode(answer, add_special_tokens=False))
+            if not tokens or eos in tokens or tokenizer.decode(
+                tokens, skip_special_tokens=True, clean_up_tokenization_spaces=False
+            ) != answer:
+                raise ValueError(f"Cannot encode answer {answer!r} losslessly")
+            for i, token in enumerate((*tokens, eos)):
+                transitions[tokens[:i]].add(token)
+            max_length = max(max_length, len(tokens) + 1)
+    return {prefix: sorted(tokens) for prefix, tokens in transitions.items()}, max_length
+
+
+def load_chat(adapter, number):
     sys.path.insert(0, str(WRAPPER.parent))
     from operator_controls_qwen35 import Qwen35Adapter
 
@@ -202,7 +223,35 @@ def load_chat(adapter):
         from peft import PeftModel
 
         model = PeftModel.from_pretrained(model, adapter, is_trainable=False).eval()
-    return Qwen35Adapter(model, processor)
+    tokenizer = processor.tokenizer
+    transitions, max_length = answer_tokens(tokenizer, number)
+
+    class AnswerChat(Qwen35Adapter):
+        def chat(self, paths, prompt):
+            import torch
+
+            with torch.inference_mode():
+                inputs = self._inputs(paths, prompt)
+                input_len = inputs["input_ids"].shape[1]
+
+                def allowed(_batch_id, ids):
+                    return transitions[tuple(ids[input_len:].tolist())]
+
+                outputs = self.model.generate(
+                    **inputs, max_new_tokens=max_length, do_sample=False, num_beams=1,
+                    prefix_allowed_tokens_fn=allowed,
+                    eos_token_id=tokenizer.eos_token_id,
+                    pad_token_id=tokenizer.eos_token_id,
+                )
+                answer = tokenizer.decode(
+                    outputs[0, input_len:], skip_special_tokens=True,
+                    clean_up_tokenization_spaces=False,
+                )
+                if parse(answer, 0, number) is None:
+                    raise RuntimeError(f"Constrained decoding returned {answer!r}")
+                return answer
+
+    return AnswerChat(model, processor)
 
 
 def run(number, args, manifest):
@@ -234,6 +283,7 @@ def run(number, args, manifest):
         manifest=seven.digest(manifest),
         model=args.model,
         adapter=identity,
+        decoding="constrained-option-numbers-v1",
         revision=seven.MODEL["revision"],
         mode=args.mode,
         rotations=args.rotations,
@@ -256,14 +306,14 @@ def run(number, args, manifest):
     def infer(row):
         nonlocal chat
         if chat is None:
-            chat = load_chat(args.adapter)
+            chat = load_chat(args.adapter, number)
         files = (
             [args.data / "images" / f for f in row["image_files"]]
             if args.mode == "visual"
             else []
         )
         return chat.chat(
-            files, prompt(row, row["rotation"], args.mode, number), max_new_tokens=32
+            files, prompt(row, row["rotation"], args.mode, number)
         )
 
     tasks = list(jobs(manifest, args.mode, args.rotations))
@@ -288,6 +338,7 @@ def report(number, out, manifest):
         ):
             raise ValueError("Report needs matching manifests and rotation counts")
         identity = {k: cfg[k] for k in ("source", "revision", "software", "rotations")}
+        identity["decoding"] = cfg.get("decoding", "unconstrained")
         if (
             cfg["model"] != model
             or cfg["mode"] != mode

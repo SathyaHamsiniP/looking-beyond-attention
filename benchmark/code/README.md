@@ -31,6 +31,8 @@ For new probing runs, use the current `09-probing/probing_7rules.py`. Existing p
 
 ## Run Experiments 11 and 12 in Colab
 
+Both models use the same answer-only decoding. Experiment 11 allows any nonempty set of options, written in ascending order. Experiment 12 allows one option. Use the constrained output paths below to preserve the original free-form runs. Accuracy here measures rule selection under this constraint.
+
 Start on a CPU runtime. Use a persistent folder outside the checkout for `WORK`. Set `RENDERER` to your existing renderer checkout at revision `71ee6120e129bd466f5cc99745a20060e61403b6`. Set `ADAPTER` to the recovered seven-rule epoch-3 `best_adapter` directory. These are shell commands for a Colab `%%bash` cell. Set the four paths with Colab `%env` first so they survive across cells. Set `REPO` to the destination for the code checkout.
 
 ```bash
@@ -45,7 +47,7 @@ python "$GEN/generate_three_operand_dataset.py" --renderer-root "$RENDERER" \
   --output-dir "$WORK/fresh-256" --num-images 256 --seed 41112
 for runner in benchmark/code/{11-evidence-sufficiency,12-context-counterfactuals}/*.py; do
   name=$(basename "$runner" .py)
-  python "$runner" prepare --historical "$WORK/historical" --data "$WORK/fresh-256" --out "$WORK/eval-256/$name"
+  python "$runner" prepare --historical "$WORK/historical" --data "$WORK/fresh-256" --out "$WORK/eval-256-constrained/$name"
 done
 ```
 
@@ -58,9 +60,9 @@ set -eu
 cd "$REPO"
 for runner in benchmark/code/{11-evidence-sufficiency,12-context-counterfactuals}/*.py; do
   name=$(basename "$runner" .py)
-  out="$WORK/smoke-256/$name"
+  out="$WORK/smoke-256-constrained/$name"
   mkdir -p "$out"
-  cp "$WORK/eval-256/$name/manifest.json" "$out/"
+  cp "$WORK/eval-256-constrained/$name/manifest.json" "$out/"
   python "$runner" run --data "$WORK/fresh-256" --out "$out" \
     --model pretrained --mode visual --rotations 1 --limit 2
   python "$runner" run --data "$WORK/fresh-256" --out "$out" \
@@ -77,7 +79,7 @@ Check the saved responses before committing more GPU time. Run the following cel
 set -eu
 cd "$REPO"
 for runner in benchmark/code/{11-evidence-sufficiency,12-context-counterfactuals}/*.py; do
-  out="$WORK/eval-256/$(basename "$runner" .py)"
+  out="$WORK/eval-256-constrained/$(basename "$runner" .py)"
   for mode in visual symbolic; do
     python "$runner" run --data "$WORK/fresh-256" --out "$out" --model pretrained --mode "$mode"
     python "$runner" run --data "$WORK/fresh-256" --out "$out" --model lora --adapter "$ADAPTER" --mode "$mode"

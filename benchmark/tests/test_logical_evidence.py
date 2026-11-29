@@ -249,3 +249,35 @@ class DesignTests(unittest.TestCase):
         )
         self.assertEqual(report["cluster_intervals"]["exact"]["clusters"], 7)
         self.assertEqual(paired_delta(scored, scored)["ci95"], [0.0, 0.0])
+
+    def test_answer_token_constraint_covers_exactly_the_allowed_answers(self):
+        from evidence_run import answer_tokens
+
+        class Tokenizer:
+            eos_token_id = 0
+
+            def encode(self, text, **kwargs):
+                return list(map(ord, text))
+
+            def decode(self, tokens, **kwargs):
+                return "".join(map(chr, tokens))
+
+        tokenizer = Tokenizer()
+        for number in (11, 12):
+            transitions, budget = answer_tokens(tokenizer, number)
+            answers = {
+                tokenizer.decode(prefix)
+                for prefix, tokens in transitions.items()
+                if tokenizer.eos_token_id in tokens
+            }
+            expected = {
+                ",".join(options)
+                for size in range(1, (7 if number == 11 else 1) + 1)
+                for options in combinations("1234567", size)
+            }
+            self.assertEqual(answers, expected)
+            self.assertEqual(budget, 1 + max(map(len, expected)))
+            for prefix, tokens in transitions.items():
+                for token in tokens:
+                    if token != tokenizer.eos_token_id:
+                        self.assertIn((*prefix, token), transitions)
