@@ -17,7 +17,7 @@ Here is a stronger pair where the fourth picture is identical in both questions.
 | 111, 011, 100, **101**, 010 | R4 |
 | 111, 011, 110, **101**, 001 | R1 |
 
-All 21 unordered rule pairs support replacement. Eighteen support the stronger context condition. R1, R2 and R3 each have only one unique configuration set. Those sets differ from one another in just one place. Each feasible rule pair appears once per repeat in its condition. Each rule gets one same-answer control. This balances feasible contrasts. R1–R3 appear less often in the context condition. The [original 32-image design audit](../../results/seven-rules/qwen3.5-4b/context-counterfactuals/design.json) lists the counts.
+All 21 unordered rule pairs support replacement. Eighteen support the stronger context condition. R1, R2 and R3 each have only one unique configuration set. Those sets differ from one another in just one place. Each feasible rule pair appears once per repeat in its condition. Each rule gets one same-answer control. This balances feasible contrasts. R1–R3 appear less often in the context condition. The [original 32-image design audit](../../results/seven-rules/qwen3.5-4b/context-changes/design.json) lists the counts.
 
 ## What Qwen receives
 
@@ -48,13 +48,13 @@ Each model condition shows 92 pair members in seven answer orders. Both models u
 | Single image | 15/92 (16.30%) | 0/18 (0%) |
 | Marginal frequency | 76/92 (82.61%) | 9/18 (50.00%) |
 
-![Both answers correct on the context pairs](../../results/seven-rules/qwen3.5-4b/context-counterfactuals/comparison.png)
+![Both answers correct on the context pairs](../../results/seven-rules/qwen3.5-4b/context-changes/comparison.png)
 
 ## What the results mean
 
 LoRA improved individual rule choices. Getting both sides of a context pair right remained rare, even when the model received the object facts as text. The frequency baseline solves half of the context pairs by counting annotated objects across the scenes. This shows that a shortcut can succeed on some of the pairs. Its scores assume perfect object information. The 126 context presentations per model condition repeat the same 18 pairs across seven orders, and some source images recur across pairs.
 
-The [saved report](../../results/seven-rules/qwen3.5-4b/context-counterfactuals/comparison.json) also gives scores for replacement and control pairs, switch rates and pair-level bootstrap intervals.
+The [saved report](../../results/seven-rules/qwen3.5-4b/context-changes/comparison.json) also gives scores for replacement and control pairs, switch rates and pair-level bootstrap intervals.
 
 ## Run in Colab
 

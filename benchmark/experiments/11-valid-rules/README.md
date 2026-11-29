@@ -41,14 +41,14 @@ Each condition has 36 evidence sets shown in seven answer orders. Both models us
 | Pretrained | Symbolic | 4/252 (1.59%) | 48.80% | 87.27% |
 | LoRA | Symbolic | 8/252 (3.17%) | 57.08% | 75.82% |
 
-![Exact set accuracy by number of consistent rules](../../results/seven-rules/qwen3.5-4b/evidence-sufficiency/comparison.png)
+![Exact set accuracy by number of consistent rules](../../results/seven-rules/qwen3.5-4b/valid-rules/comparison.png)
 
 ## What the results mean
 
 The models rarely returned the complete set of valid rules. LoRA improved visual precision and lost recall, leaving the exact score at three correct answers. Giving the object facts directly still left exact match below 4% in both models. The failure therefore extends beyond the visual version of this task. The 252 presentations in each condition reuse 36 prefixes from seven chains, so small differences and individual points in the plot should be read with care.
 
-The [saved report](../../results/seven-rules/qwen3.5-4b/evidence-sufficiency/comparison.json) includes scores by rule, order agreement, elimination and chain-level bootstrap intervals.
+The [saved report](../../results/seven-rules/qwen3.5-4b/valid-rules/comparison.json) includes scores by rule, order agreement, elimination and chain-level bootstrap intervals.
 
 ## Run in Colab
 
-Use the [shared Colab commands](../../code/README.md#run-experiments-11-and-12-in-colab) with experiment 11. The [original 32-image design counts](../../results/seven-rules/qwen3.5-4b/evidence-sufficiency/design.json) describe verified inputs. The published comparison used the 256-image pool and constrained decoder at commit `73ddcf6`.
+Use the [shared Colab commands](../../code/README.md#run-experiments-11-and-12-in-colab) with experiment 11. The [original 32-image design counts](../../results/seven-rules/qwen3.5-4b/valid-rules/design.json) describe verified inputs. The published comparison used the 256-image pool and constrained decoder at commit `73ddcf6`.

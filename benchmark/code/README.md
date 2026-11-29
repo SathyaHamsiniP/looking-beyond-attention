@@ -45,7 +45,7 @@ GEN=three-operand-experiments/code/00-data-generation
 python "$GEN/download_dataset.py" --output-dir "$WORK/historical"
 python "$GEN/generate_three_operand_dataset.py" --renderer-root "$RENDERER" \
   --output-dir "$WORK/fresh-256" --num-images 256 --seed 41112
-for runner in benchmark/code/{11-evidence-sufficiency,12-context-counterfactuals}/*.py; do
+for runner in benchmark/code/{11-valid-rules,12-context-changes}/*.py; do
   name=$(basename "$runner" .py)
   python "$runner" prepare --historical "$WORK/historical" --data "$WORK/fresh-256" --out "$WORK/eval-256-constrained/$name"
 done
@@ -58,7 +58,7 @@ Switch to a compatible CUDA runtime for inference. From the checkout, run `pytho
 ```bash
 set -eu
 cd "$REPO"
-for runner in benchmark/code/{11-evidence-sufficiency,12-context-counterfactuals}/*.py; do
+for runner in benchmark/code/{11-valid-rules,12-context-changes}/*.py; do
   name=$(basename "$runner" .py)
   out="$WORK/smoke-256-constrained/$name"
   mkdir -p "$out"
@@ -78,7 +78,7 @@ Check the saved responses before committing more GPU time. Run the following cel
 ```bash
 set -eu
 cd "$REPO"
-for runner in benchmark/code/{11-evidence-sufficiency,12-context-counterfactuals}/*.py; do
+for runner in benchmark/code/{11-valid-rules,12-context-changes}/*.py; do
   out="$WORK/eval-256-constrained/$(basename "$runner" .py)"
   for mode in visual symbolic; do
     python "$runner" run --data "$WORK/fresh-256" --out "$out" --model pretrained --mode "$mode"
