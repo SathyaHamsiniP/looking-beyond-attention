@@ -1,0 +1,1200 @@
+{
+  "conditions": {
+    "pretrained/visual": {
+      "sets": 36,
+      "groups": 7,
+      "presentations": 252,
+      "rates": {
+        "exact": 0.011904761904761904,
+        "invalid_format": 0.0,
+        "valid_incorrect": 0.9880952380952381,
+        "all_selected_rules_consistent": 0.03968253968253968,
+        "exact/candidates-5": 0.047619047619047616,
+        "exact/progressive": 0.011904761904761904,
+        "precision_macro_set": 0.4880952380952381,
+        "recall_macro_set": 0.7687830687830688,
+        "exact/candidates-4": 0.0,
+        "exact/candidates-3": 0.0,
+        "exact/candidates-2": 0.0,
+        "exact/candidates-1": 0.0,
+        "exact/candidates-6": 0.02857142857142857,
+        "recall/R1": 0.5462184873949579,
+        "precision/R1": 0.5909090909090909,
+        "recall/R2": 0.7142857142857143,
+        "precision/R2": 0.4166666666666667,
+        "recall/R3": 0.8367346938775511,
+        "precision/R3": 0.5829383886255924,
+        "recall/R4": 0.7071428571428572,
+        "precision/R4": 0.553072625698324,
+        "recall/R5": 0.8506493506493507,
+        "precision/R5": 0.6093023255813953,
+        "recall/R6": 0.8461538461538461,
+        "precision/R6": 0.3615023474178404,
+        "recall/R7": 0.9010989010989011,
+        "precision/R7": 0.3813953488372093,
+        "order_agreement": 0.042328042328042326,
+        "correct_elimination": 0.00510204081632653,
+        "invalid_rule_reintroduced": 0.21481481481481482
+      },
+      "denominators": {
+        "exact": 252,
+        "invalid_format": 252,
+        "valid_incorrect": 252,
+        "all_selected_rules_consistent": 252,
+        "exact/candidates-5": 42,
+        "exact/progressive": 252,
+        "precision_macro_set": 252,
+        "recall_macro_set": 252,
+        "exact/candidates-4": 42,
+        "exact/candidates-3": 42,
+        "exact/candidates-2": 42,
+        "exact/candidates-1": 49,
+        "exact/candidates-6": 35,
+        "recall/R1": 119,
+        "precision/R1": 110,
+        "recall/R2": 105,
+        "precision/R2": 180,
+        "recall/R3": 147,
+        "precision/R3": 211,
+        "recall/R4": 140,
+        "precision/R4": 179,
+        "recall/R5": 154,
+        "precision/R5": 215,
+        "recall/R6": 91,
+        "precision/R6": 213,
+        "recall/R7": 91,
+        "precision/R7": 215,
+        "order_agreement": 756,
+        "correct_elimination": 196,
+        "invalid_rule_reintroduced": 135
+      },
+      "cluster_intervals": {
+        "exact": {
+          "clusters": 7,
+          "ci95": [
+            0.0037593984962406013,
+            0.023809523809523808
+          ]
+        },
+        "invalid_format": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid_incorrect": {
+          "clusters": 7,
+          "ci95": [
+            0.9761904761904762,
+            0.9963369963369964
+          ]
+        },
+        "all_selected_rules_consistent": {
+          "clusters": 7,
+          "ci95": [
+            0.019305019305019305,
+            0.061224489795918366
+          ]
+        },
+        "exact/candidates-5": {
+          "clusters": 6,
+          "ci95": [
+            0.0,
+            0.09523809523809523
+          ]
+        },
+        "exact/progressive": {
+          "clusters": 7,
+          "ci95": [
+            0.003663003663003663,
+            0.023809523809523808
+          ]
+        },
+        "precision_macro_set": {
+          "clusters": 7,
+          "ci95": [
+            0.4702093658892128,
+            0.507624716553288
+          ]
+        },
+        "recall_macro_set": {
+          "clusters": 7,
+          "ci95": [
+            0.7176632653061223,
+            0.8158519513068386
+          ]
+        },
+        "exact/candidates-4": {
+          "clusters": 6,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/candidates-3": {
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/candidates-2": {
+          "clusters": 6,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/candidates-1": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/candidates-6": {
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.08571428571428572
+          ]
+        },
+        "recall/R1": {
+          "clusters": 5,
+          "ci95": [
+            0.4957983193277311,
+            0.6285714285714286
+          ]
+        },
+        "precision/R1": {
+          "clusters": 7,
+          "ci95": [
+            0.2911921209858103,
+            0.8362068965517241
+          ]
+        },
+        "recall/R2": {
+          "clusters": 5,
+          "ci95": [
+            0.7142857142857143,
+            0.7142857142857143
+          ]
+        },
+        "precision/R2": {
+          "clusters": 7,
+          "ci95": [
+            0.15870927318295738,
+            0.6944444444444444
+          ]
+        },
+        "recall/R3": {
+          "clusters": 7,
+          "ci95": [
+            0.8246753246753247,
+            0.8503401360544217
+          ]
+        },
+        "precision/R3": {
+          "clusters": 7,
+          "ci95": [
+            0.4337899543378995,
+            0.755
+          ]
+        },
+        "recall/R4": {
+          "clusters": 6,
+          "ci95": [
+            0.6956521739130435,
+            0.7142857142857143
+          ]
+        },
+        "precision/R4": {
+          "clusters": 7,
+          "ci95": [
+            0.3142857142857143,
+            0.7727272727272727
+          ]
+        },
+        "recall/R5": {
+          "clusters": 7,
+          "ci95": [
+            0.84,
+            0.8571428571428571
+          ]
+        },
+        "precision/R5": {
+          "clusters": 7,
+          "ci95": [
+            0.45714285714285713,
+            0.7818181818181819
+          ]
+        },
+        "recall/R6": {
+          "clusters": 6,
+          "ci95": [
+            0.8095238095238095,
+            0.8571428571428571
+          ]
+        },
+        "precision/R6": {
+          "clusters": 7,
+          "ci95": [
+            0.13592233009708737,
+            0.641860465116279
+          ]
+        },
+        "recall/R7": {
+          "clusters": 4,
+          "ci95": [
+            0.8775510204081632,
+            0.9285714285714286
+          ]
+        },
+        "precision/R7": {
+          "clusters": 7,
+          "ci95": [
+            0.09178743961352658,
+            0.6822033898305084
+          ]
+        },
+        "order_agreement": {
+          "clusters": 7,
+          "ci95": [
+            0.036734693877551024,
+            0.0489060489060489
+          ]
+        },
+        "correct_elimination": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.015306122448979591
+          ]
+        },
+        "invalid_rule_reintroduced": {
+          "clusters": 7,
+          "ci95": [
+            0.09473684210526316,
+            0.2914285714285714
+          ]
+        }
+      },
+      "response_counts": {
+        "valid_correct": 3,
+        "valid_incorrect": 249,
+        "invalid_format": 0
+      }
+    },
+    "pretrained/symbolic": {
+      "sets": 36,
+      "groups": 7,
+      "presentations": 252,
+      "rates": {
+        "exact": 0.015873015873015872,
+        "invalid_format": 0.0,
+        "valid_incorrect": 0.9841269841269841,
+        "all_selected_rules_consistent": 0.03968253968253968,
+        "exact/candidates-5": 0.023809523809523808,
+        "exact/progressive": 0.015873015873015872,
+        "precision_macro_set": 0.4880196523053666,
+        "recall_macro_set": 0.8726851851851852,
+        "exact/candidates-4": 0.0,
+        "exact/candidates-3": 0.0,
+        "exact/candidates-2": 0.0,
+        "exact/candidates-1": 0.0,
+        "exact/candidates-6": 0.08571428571428572,
+        "recall/R1": 1.0,
+        "precision/R1": 0.476,
+        "recall/R2": 0.8380952380952381,
+        "precision/R2": 0.42718446601941745,
+        "recall/R3": 0.9863945578231292,
+        "precision/R3": 0.58,
+        "recall/R4": 0.7642857142857142,
+        "precision/R4": 0.5572916666666666,
+        "recall/R5": 0.8311688311688312,
+        "precision/R5": 0.5953488372093023,
+        "recall/R6": 0.7912087912087912,
+        "precision/R6": 0.3412322274881517,
+        "recall/R7": 0.7472527472527473,
+        "precision/R7": 0.35233160621761656,
+        "order_agreement": 0.25793650793650796,
+        "correct_elimination": 0.015306122448979591,
+        "invalid_rule_reintroduced": 0.313953488372093
+      },
+      "denominators": {
+        "exact": 252,
+        "invalid_format": 252,
+        "valid_incorrect": 252,
+        "all_selected_rules_consistent": 252,
+        "exact/candidates-5": 42,
+        "exact/progressive": 252,
+        "precision_macro_set": 252,
+        "recall_macro_set": 252,
+        "exact/candidates-4": 42,
+        "exact/candidates-3": 42,
+        "exact/candidates-2": 42,
+        "exact/candidates-1": 49,
+        "exact/candidates-6": 35,
+        "recall/R1": 119,
+        "precision/R1": 250,
+        "recall/R2": 105,
+        "precision/R2": 206,
+        "recall/R3": 147,
+        "precision/R3": 250,
+        "recall/R4": 140,
+        "precision/R4": 192,
+        "recall/R5": 154,
+        "precision/R5": 215,
+        "recall/R6": 91,
+        "precision/R6": 211,
+        "recall/R7": 91,
+        "precision/R7": 193,
+        "order_agreement": 756,
+        "correct_elimination": 196,
+        "invalid_rule_reintroduced": 86
+      },
+      "cluster_intervals": {
+        "exact": {
+          "clusters": 7,
+          "ci95": [
+            0.003968253968253968,
+            0.024489795918367346
+          ]
+        },
+        "invalid_format": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid_incorrect": {
+          "clusters": 7,
+          "ci95": [
+            0.9755102040816327,
+            0.996031746031746
+          ]
+        },
+        "all_selected_rules_consistent": {
+          "clusters": 7,
+          "ci95": [
+            0.015873015873015872,
+            0.061224489795918366
+          ]
+        },
+        "exact/candidates-5": {
+          "clusters": 6,
+          "ci95": [
+            0.0,
+            0.07142857142857142
+          ]
+        },
+        "exact/progressive": {
+          "clusters": 7,
+          "ci95": [
+            0.003968253968253968,
+            0.024489795918367346
+          ]
+        },
+        "precision_macro_set": {
+          "clusters": 7,
+          "ci95": [
+            0.44908549896566813,
+            0.528561710398445
+          ]
+        },
+        "recall_macro_set": {
+          "clusters": 7,
+          "ci95": [
+            0.8519948519948518,
+            0.8918367346938776
+          ]
+        },
+        "exact/candidates-4": {
+          "clusters": 6,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/candidates-3": {
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/candidates-2": {
+          "clusters": 6,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/candidates-1": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/candidates-6": {
+          "clusters": 5,
+          "ci95": [
+            0.02857142857142857,
+            0.14285714285714285
+          ]
+        },
+        "recall/R1": {
+          "clusters": 5,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "precision/R1": {
+          "clusters": 7,
+          "ci95": [
+            0.19678714859437751,
+            0.7714285714285715
+          ]
+        },
+        "recall/R2": {
+          "clusters": 5,
+          "ci95": [
+            0.8131868131868132,
+            0.8571428571428571
+          ]
+        },
+        "precision/R2": {
+          "clusters": 7,
+          "ci95": [
+            0.16981132075471697,
+            0.6991014749813284
+          ]
+        },
+        "recall/R3": {
+          "clusters": 7,
+          "ci95": [
+            0.9693877551020408,
+            1.0
+          ]
+        },
+        "precision/R3": {
+          "clusters": 7,
+          "ci95": [
+            0.4280155642023346,
+            0.7459677419354839
+          ]
+        },
+        "recall/R4": {
+          "clusters": 6,
+          "ci95": [
+            0.7142857142857143,
+            0.7959183673469388
+          ]
+        },
+        "precision/R4": {
+          "clusters": 7,
+          "ci95": [
+            0.3010752688172043,
+            0.7810984141791044
+          ]
+        },
+        "recall/R5": {
+          "clusters": 7,
+          "ci95": [
+            0.7815126050420168,
+            0.8630952380952381
+          ]
+        },
+        "precision/R5": {
+          "clusters": 7,
+          "ci95": [
+            0.4266598984771574,
+            0.7753518984686383
+          ]
+        },
+        "recall/R6": {
+          "clusters": 6,
+          "ci95": [
+            0.7692307692307693,
+            0.8333333333333334
+          ]
+        },
+        "precision/R6": {
+          "clusters": 7,
+          "ci95": [
+            0.13333333333333333,
+            0.6176470588235294
+          ]
+        },
+        "recall/R7": {
+          "clusters": 4,
+          "ci95": [
+            0.6666666666666666,
+            0.7785714285714286
+          ]
+        },
+        "precision/R7": {
+          "clusters": 7,
+          "ci95": [
+            0.07446808510638298,
+            0.6513659793814421
+          ]
+        },
+        "order_agreement": {
+          "clusters": 7,
+          "ci95": [
+            0.2175032175032175,
+            0.29931972789115646
+          ]
+        },
+        "correct_elimination": {
+          "clusters": 7,
+          "ci95": [
+            0.00510204081632653,
+            0.030612244897959183
+          ]
+        },
+        "invalid_rule_reintroduced": {
+          "clusters": 7,
+          "ci95": [
+            0.21052631578947367,
+            0.4117647058823529
+          ]
+        }
+      },
+      "response_counts": {
+        "valid_correct": 4,
+        "valid_incorrect": 248,
+        "invalid_format": 0
+      }
+    },
+    "lora/visual": {
+      "sets": 36,
+      "groups": 7,
+      "presentations": 252,
+      "rates": {
+        "exact": 0.011904761904761904,
+        "invalid_format": 0.0,
+        "valid_incorrect": 0.9880952380952381,
+        "all_selected_rules_consistent": 0.14682539682539683,
+        "exact/candidates-5": 0.0,
+        "exact/progressive": 0.011904761904761904,
+        "precision_macro_set": 0.5209372637944066,
+        "recall_macro_set": 0.598015873015873,
+        "exact/candidates-4": 0.0,
+        "exact/candidates-3": 0.0,
+        "exact/candidates-2": 0.023809523809523808,
+        "exact/candidates-1": 0.04081632653061224,
+        "exact/candidates-6": 0.0,
+        "recall/R1": 0.31092436974789917,
+        "precision/R1": 0.6981132075471698,
+        "recall/R2": 0.6952380952380952,
+        "precision/R2": 0.6403508771929824,
+        "recall/R3": 0.7891156462585034,
+        "precision/R3": 0.6338797814207651,
+        "recall/R4": 0.5571428571428572,
+        "precision/R4": 0.6902654867256637,
+        "recall/R5": 0.4675324675324675,
+        "precision/R5": 0.7422680412371134,
+        "recall/R6": 0.8791208791208791,
+        "precision/R6": 0.3669724770642202,
+        "recall/R7": 0.4065934065934066,
+        "precision/R7": 0.23125,
+        "order_agreement": 0.1111111111111111,
+        "correct_elimination": 0.20408163265306123,
+        "invalid_rule_reintroduced": 0.48520710059171596
+      },
+      "denominators": {
+        "exact": 252,
+        "invalid_format": 252,
+        "valid_incorrect": 252,
+        "all_selected_rules_consistent": 252,
+        "exact/candidates-5": 42,
+        "exact/progressive": 252,
+        "precision_macro_set": 252,
+        "recall_macro_set": 252,
+        "exact/candidates-4": 42,
+        "exact/candidates-3": 42,
+        "exact/candidates-2": 42,
+        "exact/candidates-1": 49,
+        "exact/candidates-6": 35,
+        "recall/R1": 119,
+        "precision/R1": 53,
+        "recall/R2": 105,
+        "precision/R2": 114,
+        "recall/R3": 147,
+        "precision/R3": 183,
+        "recall/R4": 140,
+        "precision/R4": 113,
+        "recall/R5": 154,
+        "precision/R5": 97,
+        "recall/R6": 91,
+        "precision/R6": 218,
+        "recall/R7": 91,
+        "precision/R7": 160,
+        "order_agreement": 756,
+        "correct_elimination": 196,
+        "invalid_rule_reintroduced": 169
+      },
+      "cluster_intervals": {
+        "exact": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.036734693877551024
+          ]
+        },
+        "invalid_format": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid_incorrect": {
+          "clusters": 7,
+          "ci95": [
+            0.963265306122449,
+            1.0
+          ]
+        },
+        "all_selected_rules_consistent": {
+          "clusters": 7,
+          "ci95": [
+            0.08163265306122448,
+            0.21428571428571427
+          ]
+        },
+        "exact/candidates-5": {
+          "clusters": 6,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/progressive": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.036734693877551024
+          ]
+        },
+        "precision_macro_set": {
+          "clusters": 7,
+          "ci95": [
+            0.4750597536311822,
+            0.5741622934888241
+          ]
+        },
+        "recall_macro_set": {
+          "clusters": 7,
+          "ci95": [
+            0.5071951312576313,
+            0.6865391156462584
+          ]
+        },
+        "exact/candidates-4": {
+          "clusters": 6,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/candidates-3": {
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/candidates-2": {
+          "clusters": 6,
+          "ci95": [
+            0.0,
+            0.07142857142857142
+          ]
+        },
+        "exact/candidates-1": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.12244897959183673
+          ]
+        },
+        "exact/candidates-6": {
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall/R1": {
+          "clusters": 5,
+          "ci95": [
+            0.15966386554621848,
+            0.4642857142857143
+          ]
+        },
+        "precision/R1": {
+          "clusters": 6,
+          "ci95": [
+            0.4126984126984127,
+            0.9454545454545454
+          ]
+        },
+        "recall/R2": {
+          "clusters": 5,
+          "ci95": [
+            0.5793650793650794,
+            0.9206349206349206
+          ]
+        },
+        "precision/R2": {
+          "clusters": 5,
+          "ci95": [
+            0.44036697247706424,
+            0.88
+          ]
+        },
+        "recall/R3": {
+          "clusters": 7,
+          "ci95": [
+            0.7371428571428571,
+            0.8571428571428571
+          ]
+        },
+        "precision/R3": {
+          "clusters": 7,
+          "ci95": [
+            0.49214659685863876,
+            0.7857231698649607
+          ]
+        },
+        "recall/R4": {
+          "clusters": 6,
+          "ci95": [
+            0.38095238095238093,
+            0.7053571428571429
+          ]
+        },
+        "precision/R4": {
+          "clusters": 7,
+          "ci95": [
+            0.4166666666666667,
+            0.926840354767184
+          ]
+        },
+        "recall/R5": {
+          "clusters": 7,
+          "ci95": [
+            0.20634920634920634,
+            0.7210884353741497
+          ]
+        },
+        "precision/R5": {
+          "clusters": 7,
+          "ci95": [
+            0.5647058823529412,
+            0.8888888888888888
+          ]
+        },
+        "recall/R6": {
+          "clusters": 6,
+          "ci95": [
+            0.7714285714285715,
+            1.0
+          ]
+        },
+        "precision/R6": {
+          "clusters": 7,
+          "ci95": [
+            0.1576399830323597,
+            0.6555210825358849
+          ]
+        },
+        "recall/R7": {
+          "clusters": 4,
+          "ci95": [
+            0.2967032967032967,
+            0.5714285714285714
+          ]
+        },
+        "precision/R7": {
+          "clusters": 7,
+          "ci95": [
+            0.061855670103092786,
+            0.5227885873119676
+          ]
+        },
+        "order_agreement": {
+          "clusters": 7,
+          "ci95": [
+            0.06666666666666667,
+            0.15538847117794485
+          ]
+        },
+        "correct_elimination": {
+          "clusters": 7,
+          "ci95": [
+            0.11734693877551021,
+            0.2857142857142857
+          ]
+        },
+        "invalid_rule_reintroduced": {
+          "clusters": 7,
+          "ci95": [
+            0.31118844276841173,
+            0.6486486486486487
+          ]
+        }
+      },
+      "response_counts": {
+        "valid_correct": 3,
+        "valid_incorrect": 249,
+        "invalid_format": 0
+      }
+    },
+    "lora/symbolic": {
+      "sets": 36,
+      "groups": 7,
+      "presentations": 252,
+      "rates": {
+        "exact": 0.031746031746031744,
+        "invalid_format": 0.0,
+        "valid_incorrect": 0.9682539682539683,
+        "all_selected_rules_consistent": 0.1746031746031746,
+        "exact/candidates-5": 0.0,
+        "exact/progressive": 0.031746031746031744,
+        "precision_macro_set": 0.5708049886621315,
+        "recall_macro_set": 0.7582010582010582,
+        "exact/candidates-4": 0.0,
+        "exact/candidates-3": 0.023809523809523808,
+        "exact/candidates-2": 0.07142857142857142,
+        "exact/candidates-1": 0.0,
+        "exact/candidates-6": 0.11428571428571428,
+        "recall/R1": 0.5798319327731093,
+        "precision/R1": 0.6509433962264151,
+        "recall/R2": 0.6285714285714286,
+        "precision/R2": 0.528,
+        "recall/R3": 0.8027210884353742,
+        "precision/R3": 0.7065868263473054,
+        "recall/R4": 0.7285714285714285,
+        "precision/R4": 0.6710526315789473,
+        "recall/R5": 0.6103896103896104,
+        "precision/R5": 0.6666666666666666,
+        "recall/R6": 0.7912087912087912,
+        "precision/R6": 0.4090909090909091,
+        "recall/R7": 0.9230769230769231,
+        "precision/R7": 0.3835616438356164,
+        "order_agreement": 0.03042328042328042,
+        "correct_elimination": 0.17857142857142858,
+        "invalid_rule_reintroduced": 0.5459770114942529
+      },
+      "denominators": {
+        "exact": 252,
+        "invalid_format": 252,
+        "valid_incorrect": 252,
+        "all_selected_rules_consistent": 252,
+        "exact/candidates-5": 42,
+        "exact/progressive": 252,
+        "precision_macro_set": 252,
+        "recall_macro_set": 252,
+        "exact/candidates-4": 42,
+        "exact/candidates-3": 42,
+        "exact/candidates-2": 42,
+        "exact/candidates-1": 49,
+        "exact/candidates-6": 35,
+        "recall/R1": 119,
+        "precision/R1": 106,
+        "recall/R2": 105,
+        "precision/R2": 125,
+        "recall/R3": 147,
+        "precision/R3": 167,
+        "recall/R4": 140,
+        "precision/R4": 152,
+        "recall/R5": 154,
+        "precision/R5": 141,
+        "recall/R6": 91,
+        "precision/R6": 176,
+        "recall/R7": 91,
+        "precision/R7": 219,
+        "order_agreement": 756,
+        "correct_elimination": 196,
+        "invalid_rule_reintroduced": 174
+      },
+      "cluster_intervals": {
+        "exact": {
+          "clusters": 7,
+          "ci95": [
+            0.02631578947368421,
+            0.04081632653061224
+          ]
+        },
+        "invalid_format": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid_incorrect": {
+          "clusters": 7,
+          "ci95": [
+            0.9591836734693877,
+            0.9736842105263158
+          ]
+        },
+        "all_selected_rules_consistent": {
+          "clusters": 7,
+          "ci95": [
+            0.1349206349206349,
+            0.21428571428571427
+          ]
+        },
+        "exact/candidates-5": {
+          "clusters": 6,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/progressive": {
+          "clusters": 7,
+          "ci95": [
+            0.02631578947368421,
+            0.04081632653061224
+          ]
+        },
+        "precision_macro_set": {
+          "clusters": 7,
+          "ci95": [
+            0.531453231292517,
+            0.6061671525753158
+          ]
+        },
+        "recall_macro_set": {
+          "clusters": 7,
+          "ci95": [
+            0.6987755102040817,
+            0.8077694235588972
+          ]
+        },
+        "exact/candidates-4": {
+          "clusters": 6,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/candidates-3": {
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.05357142857142857
+          ]
+        },
+        "exact/candidates-2": {
+          "clusters": 6,
+          "ci95": [
+            0.023809523809523808,
+            0.11904761904761904
+          ]
+        },
+        "exact/candidates-1": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/candidates-6": {
+          "clusters": 5,
+          "ci95": [
+            0.05714285714285714,
+            0.14285714285714285
+          ]
+        },
+        "recall/R1": {
+          "clusters": 5,
+          "ci95": [
+            0.2857142857142857,
+            0.8214285714285714
+          ]
+        },
+        "precision/R1": {
+          "clusters": 7,
+          "ci95": [
+            0.2647058823529412,
+            0.8636897498474672
+          ]
+        },
+        "recall/R2": {
+          "clusters": 5,
+          "ci95": [
+            0.5142857142857142,
+            0.7244897959183674
+          ]
+        },
+        "precision/R2": {
+          "clusters": 7,
+          "ci95": [
+            0.2169811320754717,
+            0.8016206117483485
+          ]
+        },
+        "recall/R3": {
+          "clusters": 7,
+          "ci95": [
+            0.7,
+            0.8730392156862742
+          ]
+        },
+        "precision/R3": {
+          "clusters": 7,
+          "ci95": [
+            0.5548780487804879,
+            0.8571428571428571
+          ]
+        },
+        "recall/R4": {
+          "clusters": 6,
+          "ci95": [
+            0.5630252100840336,
+            0.8571428571428571
+          ]
+        },
+        "precision/R4": {
+          "clusters": 7,
+          "ci95": [
+            0.4319798165137615,
+            0.8383233532934131
+          ]
+        },
+        "recall/R5": {
+          "clusters": 7,
+          "ci95": [
+            0.5324675324675324,
+            0.6842105263157895
+          ]
+        },
+        "precision/R5": {
+          "clusters": 7,
+          "ci95": [
+            0.515625,
+            0.8225806451612904
+          ]
+        },
+        "recall/R6": {
+          "clusters": 6,
+          "ci95": [
+            0.7380952380952381,
+            0.9285714285714286
+          ]
+        },
+        "precision/R6": {
+          "clusters": 7,
+          "ci95": [
+            0.18452380952380953,
+            0.6738090145148967
+          ]
+        },
+        "recall/R7": {
+          "clusters": 4,
+          "ci95": [
+            0.7346938775510204,
+            0.9714285714285714
+          ]
+        },
+        "precision/R7": {
+          "clusters": 7,
+          "ci95": [
+            0.067776952647213,
+            0.6864607309757965
+          ]
+        },
+        "order_agreement": {
+          "clusters": 7,
+          "ci95": [
+            0.014965986394557823,
+            0.047619047619047616
+          ]
+        },
+        "correct_elimination": {
+          "clusters": 7,
+          "ci95": [
+            0.12244897959183673,
+            0.23979591836734693
+          ]
+        },
+        "invalid_rule_reintroduced": {
+          "clusters": 7,
+          "ci95": [
+            0.3772279515043986,
+            0.6881188118811881
+          ]
+        }
+      },
+      "response_counts": {
+        "valid_correct": 8,
+        "valid_incorrect": 244,
+        "invalid_format": 0
+      }
+    }
+  },
+  "paired_differences": {
+    "lora-minus-pretrained/visual": {
+      "groups": 7,
+      "mean": 4.956352788505163e-19,
+      "improved": 1,
+      "tied": 3,
+      "declined": 3,
+      "ci95": [
+        -0.02040816326530612,
+        0.03265306122448979
+      ]
+    },
+    "lora-minus-pretrained/symbolic": {
+      "groups": 7,
+      "mean": 0.01564625850340136,
+      "improved": 4,
+      "tied": 3,
+      "declined": 0,
+      "ci95": [
+        0.004081632653061224,
+        0.024489795918367346
+      ]
+    },
+    "symbolic-minus-visual/pretrained": {
+      "groups": 7,
+      "mean": 0.004081632653061224,
+      "improved": 2,
+      "tied": 4,
+      "declined": 1,
+      "ci95": [
+        -0.00816326530612245,
+        0.016326530612244896
+      ]
+    },
+    "symbolic-minus-visual/lora": {
+      "groups": 7,
+      "mean": 0.019727891156462583,
+      "improved": 6,
+      "tied": 0,
+      "declined": 1,
+      "ci95": [
+        -0.008843537414965989,
+        0.039455782312925174
+      ]
+    }
+  },
+  "uncertainty": {
+    "method": "95% percentile cluster bootstrap",
+    "draws": 5000,
+    "seed": 2026,
+    "unit": "chain"
+  }
+}

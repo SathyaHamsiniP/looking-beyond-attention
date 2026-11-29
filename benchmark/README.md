@@ -13,8 +13,8 @@ These benchmark experiments explore those questions with **Qwen3.5-4B**. In each
 | [09 — Probing](experiments/09-seven-rule-probing/README.md) | Is rule-related information present inside Qwen even when its answer is wrong? | Final-layer probes scored **30.6%, 38.8%, and 20.4%** with one, five, and ten images; Qwen itself scored about 14.3%. |
 | [06 — LoRA](experiments/06-seven-rule-lora/README.md) | Would additional training help? | **48/343 → 112/343 correct (13.99% → 32.65%)**, a gain of 18.66 percentage points after 111 updates; epoch 3 was selected. |
 | [10 — Patching after LoRA](experiments/10-layer-patching/README.md) | Which layer helped after training, and can it change which rule Qwen chooses? | Validation answers and test pairs checked. Layer measurements pending. |
-| [11 — Evidence sufficiency](experiments/11-evidence-sufficiency/README.md) | Can Qwen keep every rule that still fits as evidence arrives? | Implemented. Awaiting GPU evaluation. |
-| [12 — Context counterfactuals](experiments/12-context-counterfactuals/README.md) | Can the same focal image support different answers when the surrounding images change? | Implemented. Awaiting GPU evaluation. |
+| [11 — Evidence sufficiency](experiments/11-evidence-sufficiency/README.md) | Can Qwen keep every rule that still fits as evidence arrives? | Visual exact set match was **3/252** for both models. The best symbolic score was **8/252**. |
+| [12 — Context counterfactuals](experiments/12-context-counterfactuals/README.md) | Can the same focal image support different answers when the surrounding images change? | Visual LoRA got both answers right on **7/126** context presentations. The annotation-based frequency shortcut solved **9/18** distinct context pairs. |
 
 LoRA improved the validation score and reduced the extreme preference for the last two answer positions. The gains were uneven: R4 and R5 improved most, while R1 and R7 became worse.
 

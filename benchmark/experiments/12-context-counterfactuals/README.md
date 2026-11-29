@@ -1,7 +1,5 @@
 # 12 — Does the surrounding evidence change the answer?
 
-**Implemented. Awaiting GPU evaluation.**
-
 One picture could cue the right answer in a rule-identification task. We ask the model to answer two matched questions separately. It never sees the other member or the pair type.
 
 | Pair | What changes? | What should happen? |
@@ -37,6 +35,27 @@ Correct answers on both context members rule out reliance on that focal image al
 
 The report counts valid correct, valid incorrect and invalid-format answers separately. The 95% intervals resample whole pairs and keep all their presentations together. Shared configurations and any shared images limit the interpretation.
 
+## Results
+
+Each model condition shows 92 pair members in seven answer orders. Both models used the same constrained decoder, which allowed one option number. All 2,576 model answers were scorable. The baselines use the object annotations and have no answer-order variation, so each pair is scored once for them.
+
+| Model or baseline | Individual answers correct | Both context answers correct |
+|---|---:|---:|
+| Pretrained, visual | 97/644 (15.06%) | 1/126 (0.79%) |
+| LoRA, visual | 172/644 (26.71%) | 7/126 (5.56%) |
+| Pretrained, symbolic | 94/644 (14.60%) | 0/126 (0%) |
+| LoRA, symbolic | 155/644 (24.07%) | 8/126 (6.35%) |
+| Single image | 15/92 (16.30%) | 0/18 (0%) |
+| Marginal frequency | 76/92 (82.61%) | 9/18 (50.00%) |
+
+![Both answers correct on the context pairs](../../results/seven-rules/qwen3.5-4b/context-counterfactuals/comparison.png)
+
+## What the results mean
+
+LoRA improved individual rule choices. Getting both sides of a context pair right remained rare, even when the model received the object facts as text. The frequency baseline solves half of the context pairs by counting annotated objects across the scenes. This shows that a shortcut can succeed on some of the pairs. Its scores assume perfect object information. The 126 context presentations per model condition repeat the same 18 pairs across seven orders, and some source images recur across pairs.
+
+The [saved report](../../results/seven-rules/qwen3.5-4b/context-counterfactuals/comparison.json) also gives scores for replacement and control pairs, switch rates and pair-level bootstrap intervals.
+
 ## Run in Colab
 
-Follow the [shared Colab commands](../../code/README.md#run-experiments-11-and-12-in-colab) with experiment 12. The default design has 46 pairs and 92 members. Use a small prediction limit first.
+Follow the [shared Colab commands](../../code/README.md#run-experiments-11-and-12-in-colab) with experiment 12. The default design has 46 pairs and 92 members. Use a small prediction limit first. The published comparison used the 256-image pool and constrained decoder at commit `73ddcf6`.

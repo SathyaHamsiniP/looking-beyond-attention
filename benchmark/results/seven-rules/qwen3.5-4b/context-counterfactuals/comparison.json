@@ -1,0 +1,2348 @@
+{
+  "conditions": {
+    "pretrained/visual": {
+      "sets": 92,
+      "groups": 46,
+      "presentations": 644,
+      "rates": {
+        "exact": 0.15062111801242237,
+        "invalid_format": 0.0,
+        "valid_incorrect": 0.8493788819875776,
+        "all_selected_rules_consistent": 0.15062111801242237,
+        "exact/candidates-1": 0.15062111801242237,
+        "exact/control": 0.17346938775510204,
+        "precision_macro_set": 0.15062111801242237,
+        "recall_macro_set": 0.15062111801242237,
+        "exact/member-0": 0.12422360248447205,
+        "exact/R7": 0.2755102040816326,
+        "exact/member-1": 0.17701863354037267,
+        "exact/R4": 0.17346938775510204,
+        "exact/R5": 0.20408163265306123,
+        "exact/R6": 0.07142857142857142,
+        "exact/R1": 0.07142857142857142,
+        "exact/R2": 0.23809523809523808,
+        "exact/R3": 0.0,
+        "exact/replacement": 0.13945578231292516,
+        "exact/context": 0.15476190476190477,
+        "recall/R1": 0.07142857142857142,
+        "precision/R1": 0.23076923076923078,
+        "recall/R2": 0.23809523809523808,
+        "precision/R2": 0.11764705882352941,
+        "recall/R3": 0.0,
+        "precision/R3": 0.0,
+        "recall/R4": 0.17346938775510204,
+        "precision/R4": 0.2236842105263158,
+        "recall/R5": 0.20408163265306123,
+        "precision/R5": 0.16393442622950818,
+        "recall/R6": 0.07142857142857142,
+        "precision/R6": 0.16279069767441862,
+        "recall/R7": 0.2755102040816326,
+        "precision/R7": 0.140625,
+        "order_agreement": 0.13612836438923395,
+        "both_correct/control": 0.16326530612244897,
+        "incorrect_switch/control": 0.12244897959183673,
+        "both_correct/replacement": 0.02040816326530612,
+        "correct_switch/replacement": 0.02040816326530612,
+        "any_switch/replacement": 0.17687074829931973,
+        "both_correct/context": 0.007936507936507936,
+        "correct_switch/context": 0.007936507936507936,
+        "any_switch/context": 0.23809523809523808
+      },
+      "denominators": {
+        "exact": 644,
+        "invalid_format": 644,
+        "valid_incorrect": 644,
+        "all_selected_rules_consistent": 644,
+        "exact/candidates-1": 644,
+        "exact/control": 98,
+        "precision_macro_set": 644,
+        "recall_macro_set": 644,
+        "exact/member-0": 322,
+        "exact/R7": 98,
+        "exact/member-1": 322,
+        "exact/R4": 98,
+        "exact/R5": 98,
+        "exact/R6": 98,
+        "exact/R1": 84,
+        "exact/R2": 84,
+        "exact/R3": 84,
+        "exact/replacement": 294,
+        "exact/context": 252,
+        "recall/R1": 84,
+        "precision/R1": 26,
+        "recall/R2": 84,
+        "precision/R2": 170,
+        "recall/R3": 84,
+        "precision/R3": 15,
+        "recall/R4": 98,
+        "precision/R4": 76,
+        "recall/R5": 98,
+        "precision/R5": 122,
+        "recall/R6": 98,
+        "precision/R6": 43,
+        "recall/R7": 98,
+        "precision/R7": 192,
+        "order_agreement": 1932,
+        "both_correct/control": 49,
+        "incorrect_switch/control": 49,
+        "both_correct/replacement": 147,
+        "correct_switch/replacement": 147,
+        "any_switch/replacement": 147,
+        "both_correct/context": 126,
+        "correct_switch/context": 126,
+        "any_switch/context": 126
+      },
+      "cluster_intervals": {
+        "exact": {
+          "clusters": 46,
+          "ci95": [
+            0.12577639751552794,
+            0.17546583850931677
+          ]
+        },
+        "invalid_format": {
+          "clusters": 46,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid_incorrect": {
+          "clusters": 46,
+          "ci95": [
+            0.8245341614906833,
+            0.8742236024844721
+          ]
+        },
+        "all_selected_rules_consistent": {
+          "clusters": 46,
+          "ci95": [
+            0.12577639751552794,
+            0.17701863354037267
+          ]
+        },
+        "exact/candidates-1": {
+          "clusters": 46,
+          "ci95": [
+            0.12577639751552794,
+            0.17546583850931677
+          ]
+        },
+        "exact/control": {
+          "clusters": 7,
+          "ci95": [
+            0.08163265306122448,
+            0.25510204081632654
+          ]
+        },
+        "precision_macro_set": {
+          "clusters": 46,
+          "ci95": [
+            0.12577639751552794,
+            0.17546583850931677
+          ]
+        },
+        "recall_macro_set": {
+          "clusters": 46,
+          "ci95": [
+            0.12577639751552794,
+            0.17546583850931677
+          ]
+        },
+        "exact/member-0": {
+          "clusters": 46,
+          "ci95": [
+            0.09316770186335403,
+            0.15527950310559005
+          ]
+        },
+        "exact/R7": {
+          "clusters": 13,
+          "ci95": [
+            0.24175824175824176,
+            0.3076923076923077
+          ]
+        },
+        "exact/member-1": {
+          "clusters": 46,
+          "ci95": [
+            0.14285714285714285,
+            0.2111801242236025
+          ]
+        },
+        "exact/R4": {
+          "clusters": 13,
+          "ci95": [
+            0.13186813186813187,
+            0.2184873949579832
+          ]
+        },
+        "exact/R5": {
+          "clusters": 13,
+          "ci95": [
+            0.17346938775510204,
+            0.23809523809523808
+          ]
+        },
+        "exact/R6": {
+          "clusters": 13,
+          "ci95": [
+            0.030612244897959183,
+            0.10989010989010989
+          ]
+        },
+        "exact/R1": {
+          "clusters": 11,
+          "ci95": [
+            0.025974025974025976,
+            0.11224489795918367
+          ]
+        },
+        "exact/R2": {
+          "clusters": 11,
+          "ci95": [
+            0.18181818181818182,
+            0.2857142857142857
+          ]
+        },
+        "exact/R3": {
+          "clusters": 11,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.1054421768707483,
+            0.17355442176870625
+          ]
+        },
+        "exact/context": {
+          "clusters": 18,
+          "ci95": [
+            0.11904761904761904,
+            0.19047619047619047
+          ]
+        },
+        "recall/R1": {
+          "clusters": 11,
+          "ci95": [
+            0.025974025974025976,
+            0.10989010989010989
+          ]
+        },
+        "precision/R1": {
+          "clusters": 20,
+          "ci95": [
+            0.07142857142857142,
+            0.41379310344827586
+          ]
+        },
+        "recall/R2": {
+          "clusters": 11,
+          "ci95": [
+            0.18181818181818182,
+            0.2857142857142857
+          ]
+        },
+        "precision/R2": {
+          "clusters": 46,
+          "ci95": [
+            0.053246606334841635,
+            0.19393939393939394
+          ]
+        },
+        "recall/R3": {
+          "clusters": 11,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "precision/R3": {
+          "clusters": 12,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall/R4": {
+          "clusters": 13,
+          "ci95": [
+            0.12244897959183673,
+            0.21904761904761905
+          ]
+        },
+        "precision/R4": {
+          "clusters": 42,
+          "ci95": [
+            0.1111111111111111,
+            0.3417804796802131
+          ]
+        },
+        "recall/R5": {
+          "clusters": 13,
+          "ci95": [
+            0.17142857142857143,
+            0.23809523809523808
+          ]
+        },
+        "precision/R5": {
+          "clusters": 46,
+          "ci95": [
+            0.08547008547008547,
+            0.2540983606557377
+          ]
+        },
+        "recall/R6": {
+          "clusters": 13,
+          "ci95": [
+            0.03296703296703297,
+            0.10989010989010989
+          ]
+        },
+        "precision/R6": {
+          "clusters": 28,
+          "ci95": [
+            0.06666666666666667,
+            0.26834212261041457
+          ]
+        },
+        "recall/R7": {
+          "clusters": 13,
+          "ci95": [
+            0.24175824175824176,
+            0.3076923076923077
+          ]
+        },
+        "precision/R7": {
+          "clusters": 46,
+          "ci95": [
+            0.07368034055727554,
+            0.21621621621621623
+          ]
+        },
+        "order_agreement": {
+          "clusters": 46,
+          "ci95": [
+            0.12008281573498965,
+            0.15217391304347827
+          ]
+        },
+        "both_correct/control": {
+          "clusters": 7,
+          "ci95": [
+            0.08163265306122448,
+            0.24489795918367346
+          ]
+        },
+        "incorrect_switch/control": {
+          "clusters": 7,
+          "ci95": [
+            0.08163265306122448,
+            0.14285714285714285
+          ]
+        },
+        "both_correct/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.0,
+            0.04081632653061224
+          ]
+        },
+        "correct_switch/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.0,
+            0.04081632653061224
+          ]
+        },
+        "any_switch/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.10204081632653061,
+            0.2585034013605442
+          ]
+        },
+        "both_correct/context": {
+          "clusters": 18,
+          "ci95": [
+            0.0,
+            0.023809523809523808
+          ]
+        },
+        "correct_switch/context": {
+          "clusters": 18,
+          "ci95": [
+            0.0,
+            0.023809523809523808
+          ]
+        },
+        "any_switch/context": {
+          "clusters": 18,
+          "ci95": [
+            0.18253968253968253,
+            0.30158730158730157
+          ]
+        }
+      },
+      "response_counts": {
+        "valid_correct": 97,
+        "valid_incorrect": 547,
+        "invalid_format": 0
+      }
+    },
+    "pretrained/symbolic": {
+      "sets": 92,
+      "groups": 46,
+      "presentations": 644,
+      "rates": {
+        "exact": 0.14596273291925466,
+        "invalid_format": 0.0,
+        "valid_incorrect": 0.8540372670807453,
+        "all_selected_rules_consistent": 0.14596273291925466,
+        "exact/candidates-1": 0.14596273291925466,
+        "exact/control": 0.14285714285714285,
+        "precision_macro_set": 0.14596273291925466,
+        "recall_macro_set": 0.14596273291925466,
+        "exact/member-0": 0.14906832298136646,
+        "exact/R7": 0.2857142857142857,
+        "exact/member-1": 0.14285714285714285,
+        "exact/R4": 0.2857142857142857,
+        "exact/R5": 0.0,
+        "exact/R6": 0.0,
+        "exact/R1": 0.2857142857142857,
+        "exact/R2": 0.03571428571428571,
+        "exact/R3": 0.13095238095238096,
+        "exact/replacement": 0.14965986394557823,
+        "exact/context": 0.14285714285714285,
+        "recall/R1": 0.2857142857142857,
+        "precision/R1": 0.13043478260869565,
+        "recall/R2": 0.03571428571428571,
+        "precision/R2": 0.16666666666666666,
+        "recall/R3": 0.13095238095238096,
+        "precision/R3": 0.13253012048192772,
+        "recall/R4": 0.2857142857142857,
+        "precision/R4": 0.16,
+        "recall/R5": 0.0,
+        "recall/R6": 0.0,
+        "recall/R7": 0.2857142857142857,
+        "precision/R7": 0.15217391304347827,
+        "order_agreement": 0.14078674948240166,
+        "both_correct/control": 0.14285714285714285,
+        "incorrect_switch/control": 0.0,
+        "both_correct/replacement": 0.006802721088435374,
+        "correct_switch/replacement": 0.006802721088435374,
+        "any_switch/replacement": 0.027210884353741496,
+        "both_correct/context": 0.0,
+        "correct_switch/context": 0.0,
+        "any_switch/context": 0.10317460317460317
+      },
+      "denominators": {
+        "exact": 644,
+        "invalid_format": 644,
+        "valid_incorrect": 644,
+        "all_selected_rules_consistent": 644,
+        "exact/candidates-1": 644,
+        "exact/control": 98,
+        "precision_macro_set": 644,
+        "recall_macro_set": 644,
+        "exact/member-0": 322,
+        "exact/R7": 98,
+        "exact/member-1": 322,
+        "exact/R4": 98,
+        "exact/R5": 98,
+        "exact/R6": 98,
+        "exact/R1": 84,
+        "exact/R2": 84,
+        "exact/R3": 84,
+        "exact/replacement": 294,
+        "exact/context": 252,
+        "recall/R1": 84,
+        "precision/R1": 184,
+        "recall/R2": 84,
+        "precision/R2": 18,
+        "recall/R3": 84,
+        "precision/R3": 83,
+        "recall/R4": 98,
+        "precision/R4": 175,
+        "recall/R5": 98,
+        "recall/R6": 98,
+        "recall/R7": 98,
+        "precision/R7": 184,
+        "order_agreement": 1932,
+        "both_correct/control": 49,
+        "incorrect_switch/control": 49,
+        "both_correct/replacement": 147,
+        "correct_switch/replacement": 147,
+        "any_switch/replacement": 147,
+        "both_correct/context": 126,
+        "correct_switch/context": 126,
+        "any_switch/context": 126
+      },
+      "cluster_intervals": {
+        "exact": {
+          "clusters": 46,
+          "ci95": [
+            0.11801242236024845,
+            0.17391304347826086
+          ]
+        },
+        "invalid_format": {
+          "clusters": 46,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid_incorrect": {
+          "clusters": 46,
+          "ci95": [
+            0.827639751552795,
+            0.8819875776397516
+          ]
+        },
+        "all_selected_rules_consistent": {
+          "clusters": 46,
+          "ci95": [
+            0.11645962732919254,
+            0.17391304347826086
+          ]
+        },
+        "exact/candidates-1": {
+          "clusters": 46,
+          "ci95": [
+            0.11952639751552797,
+            0.17236024844720496
+          ]
+        },
+        "exact/control": {
+          "clusters": 7,
+          "ci95": [
+            0.04081632653061224,
+            0.24489795918367346
+          ]
+        },
+        "precision_macro_set": {
+          "clusters": 46,
+          "ci95": [
+            0.11801242236024845,
+            0.17391304347826086
+          ]
+        },
+        "recall_macro_set": {
+          "clusters": 46,
+          "ci95": [
+            0.11801242236024845,
+            0.17391304347826086
+          ]
+        },
+        "exact/member-0": {
+          "clusters": 46,
+          "ci95": [
+            0.11180124223602485,
+            0.18633540372670807
+          ]
+        },
+        "exact/R7": {
+          "clusters": 13,
+          "ci95": [
+            0.2857142857142857,
+            0.2857142857142857
+          ]
+        },
+        "exact/member-1": {
+          "clusters": 46,
+          "ci95": [
+            0.10559006211180125,
+            0.18012422360248448
+          ]
+        },
+        "exact/R4": {
+          "clusters": 13,
+          "ci95": [
+            0.2857142857142857,
+            0.2857142857142857
+          ]
+        },
+        "exact/R5": {
+          "clusters": 13,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/R6": {
+          "clusters": 13,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/R1": {
+          "clusters": 11,
+          "ci95": [
+            0.2857142857142857,
+            0.2857142857142857
+          ]
+        },
+        "exact/R2": {
+          "clusters": 11,
+          "ci95": [
+            0.0,
+            0.07792207792207792
+          ]
+        },
+        "exact/R3": {
+          "clusters": 11,
+          "ci95": [
+            0.1038961038961039,
+            0.14285714285714285
+          ]
+        },
+        "exact/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.11224489795918367,
+            0.1870748299319728
+          ]
+        },
+        "exact/context": {
+          "clusters": 18,
+          "ci95": [
+            0.10317460317460317,
+            0.1865079365079365
+          ]
+        },
+        "recall/R1": {
+          "clusters": 11,
+          "ci95": [
+            0.2857142857142857,
+            0.2857142857142857
+          ]
+        },
+        "precision/R1": {
+          "clusters": 46,
+          "ci95": [
+            0.06520857814336076,
+            0.20652173913043478
+          ]
+        },
+        "recall/R2": {
+          "clusters": 11,
+          "ci95": [
+            0.0,
+            0.07792207792207792
+          ]
+        },
+        "precision/R2": {
+          "clusters": 14,
+          "ci95": [
+            0.0,
+            0.3333333333333333
+          ]
+        },
+        "recall/R3": {
+          "clusters": 11,
+          "ci95": [
+            0.1038961038961039,
+            0.14285714285714285
+          ]
+        },
+        "precision/R3": {
+          "clusters": 45,
+          "ci95": [
+            0.06097560975609756,
+            0.21176470588235294
+          ]
+        },
+        "recall/R4": {
+          "clusters": 13,
+          "ci95": [
+            0.2857142857142857,
+            0.2857142857142857
+          ]
+        },
+        "precision/R4": {
+          "clusters": 46,
+          "ci95": [
+            0.09090909090909091,
+            0.23863636363636365
+          ]
+        },
+        "recall/R5": {
+          "clusters": 13,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall/R6": {
+          "clusters": 13,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall/R7": {
+          "clusters": 13,
+          "ci95": [
+            0.2857142857142857,
+            0.2857142857142857
+          ]
+        },
+        "precision/R7": {
+          "clusters": 46,
+          "ci95": [
+            0.08602150537634409,
+            0.22826086956521738
+          ]
+        },
+        "order_agreement": {
+          "clusters": 46,
+          "ci95": [
+            0.13664596273291926,
+            0.14440993788819875
+          ]
+        },
+        "both_correct/control": {
+          "clusters": 7,
+          "ci95": [
+            0.04081632653061224,
+            0.24489795918367346
+          ]
+        },
+        "incorrect_switch/control": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "both_correct/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.0,
+            0.02040816326530612
+          ]
+        },
+        "correct_switch/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.0,
+            0.02040816326530612
+          ]
+        },
+        "any_switch/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.0,
+            0.061224489795918366
+          ]
+        },
+        "both_correct/context": {
+          "clusters": 18,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "correct_switch/context": {
+          "clusters": 18,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "any_switch/context": {
+          "clusters": 18,
+          "ci95": [
+            0.05555555555555555,
+            0.15873015873015872
+          ]
+        }
+      },
+      "response_counts": {
+        "valid_correct": 94,
+        "valid_incorrect": 550,
+        "invalid_format": 0
+      }
+    },
+    "lora/visual": {
+      "sets": 92,
+      "groups": 46,
+      "presentations": 644,
+      "rates": {
+        "exact": 0.2670807453416149,
+        "invalid_format": 0.0,
+        "valid_incorrect": 0.7329192546583851,
+        "all_selected_rules_consistent": 0.2670807453416149,
+        "exact/candidates-1": 0.2670807453416149,
+        "exact/control": 0.3877551020408163,
+        "precision_macro_set": 0.2670807453416149,
+        "recall_macro_set": 0.2670807453416149,
+        "exact/member-0": 0.2453416149068323,
+        "exact/R7": 0.12244897959183673,
+        "exact/member-1": 0.2888198757763975,
+        "exact/R4": 0.46938775510204084,
+        "exact/R5": 0.40816326530612246,
+        "exact/R6": 0.25510204081632654,
+        "exact/R1": 0.08333333333333333,
+        "exact/R2": 0.19047619047619047,
+        "exact/R3": 0.30952380952380953,
+        "exact/replacement": 0.2619047619047619,
+        "exact/context": 0.2261904761904762,
+        "recall/R1": 0.08333333333333333,
+        "precision/R1": 0.2692307692307692,
+        "recall/R2": 0.19047619047619047,
+        "precision/R2": 0.2807017543859649,
+        "recall/R3": 0.30952380952380953,
+        "precision/R3": 0.24074074074074073,
+        "recall/R4": 0.46938775510204084,
+        "precision/R4": 0.25136612021857924,
+        "recall/R5": 0.40816326530612246,
+        "precision/R5": 0.40404040404040403,
+        "recall/R6": 0.25510204081632654,
+        "precision/R6": 0.25773195876288657,
+        "recall/R7": 0.12244897959183673,
+        "precision/R7": 0.16216216216216217,
+        "order_agreement": 0.42287784679089024,
+        "both_correct/control": 0.30612244897959184,
+        "incorrect_switch/control": 0.3877551020408163,
+        "both_correct/replacement": 0.047619047619047616,
+        "correct_switch/replacement": 0.047619047619047616,
+        "any_switch/replacement": 0.4013605442176871,
+        "both_correct/context": 0.05555555555555555,
+        "correct_switch/context": 0.05555555555555555,
+        "any_switch/context": 0.7698412698412699
+      },
+      "denominators": {
+        "exact": 644,
+        "invalid_format": 644,
+        "valid_incorrect": 644,
+        "all_selected_rules_consistent": 644,
+        "exact/candidates-1": 644,
+        "exact/control": 98,
+        "precision_macro_set": 644,
+        "recall_macro_set": 644,
+        "exact/member-0": 322,
+        "exact/R7": 98,
+        "exact/member-1": 322,
+        "exact/R4": 98,
+        "exact/R5": 98,
+        "exact/R6": 98,
+        "exact/R1": 84,
+        "exact/R2": 84,
+        "exact/R3": 84,
+        "exact/replacement": 294,
+        "exact/context": 252,
+        "recall/R1": 84,
+        "precision/R1": 26,
+        "recall/R2": 84,
+        "precision/R2": 57,
+        "recall/R3": 84,
+        "precision/R3": 108,
+        "recall/R4": 98,
+        "precision/R4": 183,
+        "recall/R5": 98,
+        "precision/R5": 99,
+        "recall/R6": 98,
+        "precision/R6": 97,
+        "recall/R7": 98,
+        "precision/R7": 74,
+        "order_agreement": 1932,
+        "both_correct/control": 49,
+        "incorrect_switch/control": 49,
+        "both_correct/replacement": 147,
+        "correct_switch/replacement": 147,
+        "any_switch/replacement": 147,
+        "both_correct/context": 126,
+        "correct_switch/context": 126,
+        "any_switch/context": 126
+      },
+      "cluster_intervals": {
+        "exact": {
+          "clusters": 46,
+          "ci95": [
+            0.2080745341614907,
+            0.3307453416149068
+          ]
+        },
+        "invalid_format": {
+          "clusters": 46,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid_incorrect": {
+          "clusters": 46,
+          "ci95": [
+            0.672360248447205,
+            0.7934782608695652
+          ]
+        },
+        "all_selected_rules_consistent": {
+          "clusters": 46,
+          "ci95": [
+            0.2080745341614907,
+            0.327639751552795
+          ]
+        },
+        "exact/candidates-1": {
+          "clusters": 46,
+          "ci95": [
+            0.20496894409937888,
+            0.32919254658385094
+          ]
+        },
+        "exact/control": {
+          "clusters": 7,
+          "ci95": [
+            0.21428571428571427,
+            0.5714285714285714
+          ]
+        },
+        "precision_macro_set": {
+          "clusters": 46,
+          "ci95": [
+            0.2080745341614907,
+            0.32608695652173914
+          ]
+        },
+        "recall_macro_set": {
+          "clusters": 46,
+          "ci95": [
+            0.2080745341614907,
+            0.327639751552795
+          ]
+        },
+        "exact/member-0": {
+          "clusters": 46,
+          "ci95": [
+            0.17391304347826086,
+            0.3198757763975155
+          ]
+        },
+        "exact/R7": {
+          "clusters": 13,
+          "ci95": [
+            0.04081632653061224,
+            0.20952380952380953
+          ]
+        },
+        "exact/member-1": {
+          "clusters": 46,
+          "ci95": [
+            0.20186335403726707,
+            0.38198757763975155
+          ]
+        },
+        "exact/R4": {
+          "clusters": 13,
+          "ci95": [
+            0.25274725274725274,
+            0.6593406593406593
+          ]
+        },
+        "exact/R5": {
+          "clusters": 13,
+          "ci95": [
+            0.2652668759811617,
+            0.5604395604395604
+          ]
+        },
+        "exact/R6": {
+          "clusters": 13,
+          "ci95": [
+            0.14285714285714285,
+            0.3697478991596639
+          ]
+        },
+        "exact/R1": {
+          "clusters": 11,
+          "ci95": [
+            0.03896103896103896,
+            0.12087912087912088
+          ]
+        },
+        "exact/R2": {
+          "clusters": 11,
+          "ci95": [
+            0.0,
+            0.3877551020408163
+          ]
+        },
+        "exact/R3": {
+          "clusters": 11,
+          "ci95": [
+            0.17857142857142858,
+            0.42857142857142855
+          ]
+        },
+        "exact/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.18027210884353742,
+            0.3401360544217687
+          ]
+        },
+        "exact/context": {
+          "clusters": 18,
+          "ci95": [
+            0.1349206349206349,
+            0.31746031746031744
+          ]
+        },
+        "recall/R1": {
+          "clusters": 11,
+          "ci95": [
+            0.03896103896103896,
+            0.12087912087912088
+          ]
+        },
+        "precision/R1": {
+          "clusters": 18,
+          "ci95": [
+            0.10344827586206896,
+            0.46153846153846156
+          ]
+        },
+        "recall/R2": {
+          "clusters": 11,
+          "ci95": [
+            0.0,
+            0.38112244897958936
+          ]
+        },
+        "precision/R2": {
+          "clusters": 19,
+          "ci95": [
+            0.0,
+            0.547945205479452
+          ]
+        },
+        "recall/R3": {
+          "clusters": 11,
+          "ci95": [
+            0.17857142857142858,
+            0.42857142857142855
+          ]
+        },
+        "precision/R3": {
+          "clusters": 28,
+          "ci95": [
+            0.1,
+            0.38938285980437815
+          ]
+        },
+        "recall/R4": {
+          "clusters": 13,
+          "ci95": [
+            0.25274725274725274,
+            0.6632653061224489
+          ]
+        },
+        "precision/R4": {
+          "clusters": 27,
+          "ci95": [
+            0.10240621577217962,
+            0.41270353302611357
+          ]
+        },
+        "recall/R5": {
+          "clusters": 13,
+          "ci95": [
+            0.2571428571428571,
+            0.5604395604395604
+          ]
+        },
+        "precision/R5": {
+          "clusters": 30,
+          "ci95": [
+            0.24,
+            0.5532046773342709
+          ]
+        },
+        "recall/R6": {
+          "clusters": 13,
+          "ci95": [
+            0.14285714285714285,
+            0.3619047619047619
+          ]
+        },
+        "precision/R6": {
+          "clusters": 32,
+          "ci95": [
+            0.11108333333333334,
+            0.4158415841584158
+          ]
+        },
+        "recall/R7": {
+          "clusters": 13,
+          "ci95": [
+            0.04081632653061224,
+            0.2087912087912088
+          ]
+        },
+        "precision/R7": {
+          "clusters": 24,
+          "ci95": [
+            0.04,
+            0.3143233082706761
+          ]
+        },
+        "order_agreement": {
+          "clusters": 46,
+          "ci95": [
+            0.37836438923395443,
+            0.46790890269151136
+          ]
+        },
+        "both_correct/control": {
+          "clusters": 7,
+          "ci95": [
+            0.10204081632653061,
+            0.5306122448979592
+          ]
+        },
+        "incorrect_switch/control": {
+          "clusters": 7,
+          "ci95": [
+            0.14285714285714285,
+            0.6530612244897959
+          ]
+        },
+        "both_correct/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.0,
+            0.11564625850340136
+          ]
+        },
+        "correct_switch/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.0,
+            0.11564625850340136
+          ]
+        },
+        "any_switch/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.2585034013605442,
+            0.5510204081632653
+          ]
+        },
+        "both_correct/context": {
+          "clusters": 18,
+          "ci95": [
+            0.015873015873015872,
+            0.10317460317460317
+          ]
+        },
+        "correct_switch/context": {
+          "clusters": 18,
+          "ci95": [
+            0.015873015873015872,
+            0.10317460317460317
+          ]
+        },
+        "any_switch/context": {
+          "clusters": 18,
+          "ci95": [
+            0.6507936507936508,
+            0.873015873015873
+          ]
+        }
+      },
+      "response_counts": {
+        "valid_correct": 172,
+        "valid_incorrect": 472,
+        "invalid_format": 0
+      }
+    },
+    "lora/symbolic": {
+      "sets": 92,
+      "groups": 46,
+      "presentations": 644,
+      "rates": {
+        "exact": 0.2406832298136646,
+        "invalid_format": 0.0,
+        "valid_incorrect": 0.7593167701863354,
+        "all_selected_rules_consistent": 0.2406832298136646,
+        "exact/candidates-1": 0.2406832298136646,
+        "exact/control": 0.2857142857142857,
+        "precision_macro_set": 0.2406832298136646,
+        "recall_macro_set": 0.2406832298136646,
+        "exact/member-0": 0.2360248447204969,
+        "exact/R7": 0.40816326530612246,
+        "exact/member-1": 0.2453416149068323,
+        "exact/R4": 0.22448979591836735,
+        "exact/R5": 0.10204081632653061,
+        "exact/R6": 0.030612244897959183,
+        "exact/R1": 0.4523809523809524,
+        "exact/R2": 0.23809523809523808,
+        "exact/R3": 0.2619047619047619,
+        "exact/replacement": 0.22448979591836735,
+        "exact/context": 0.24206349206349206,
+        "recall/R1": 0.4523809523809524,
+        "precision/R1": 0.2550335570469799,
+        "recall/R2": 0.23809523809523808,
+        "precision/R2": 0.24096385542168675,
+        "recall/R3": 0.2619047619047619,
+        "precision/R3": 0.23157894736842105,
+        "recall/R4": 0.22448979591836735,
+        "precision/R4": 0.2268041237113402,
+        "recall/R5": 0.10204081632653061,
+        "precision/R5": 0.38461538461538464,
+        "recall/R6": 0.030612244897959183,
+        "precision/R6": 0.3,
+        "recall/R7": 0.40816326530612246,
+        "precision/R7": 0.21739130434782608,
+        "order_agreement": 0.21014492753623187,
+        "both_correct/control": 0.2857142857142857,
+        "incorrect_switch/control": 0.0,
+        "both_correct/replacement": 0.034013605442176874,
+        "correct_switch/replacement": 0.034013605442176874,
+        "any_switch/replacement": 0.3469387755102041,
+        "both_correct/context": 0.06349206349206349,
+        "correct_switch/context": 0.06349206349206349,
+        "any_switch/context": 0.626984126984127
+      },
+      "denominators": {
+        "exact": 644,
+        "invalid_format": 644,
+        "valid_incorrect": 644,
+        "all_selected_rules_consistent": 644,
+        "exact/candidates-1": 644,
+        "exact/control": 98,
+        "precision_macro_set": 644,
+        "recall_macro_set": 644,
+        "exact/member-0": 322,
+        "exact/R7": 98,
+        "exact/member-1": 322,
+        "exact/R4": 98,
+        "exact/R5": 98,
+        "exact/R6": 98,
+        "exact/R1": 84,
+        "exact/R2": 84,
+        "exact/R3": 84,
+        "exact/replacement": 294,
+        "exact/context": 252,
+        "recall/R1": 84,
+        "precision/R1": 149,
+        "recall/R2": 84,
+        "precision/R2": 83,
+        "recall/R3": 84,
+        "precision/R3": 95,
+        "recall/R4": 98,
+        "precision/R4": 97,
+        "recall/R5": 98,
+        "precision/R5": 26,
+        "recall/R6": 98,
+        "precision/R6": 10,
+        "recall/R7": 98,
+        "precision/R7": 184,
+        "order_agreement": 1932,
+        "both_correct/control": 49,
+        "incorrect_switch/control": 49,
+        "both_correct/replacement": 147,
+        "correct_switch/replacement": 147,
+        "any_switch/replacement": 147,
+        "both_correct/context": 126,
+        "correct_switch/context": 126,
+        "any_switch/context": 126
+      },
+      "cluster_intervals": {
+        "exact": {
+          "clusters": 46,
+          "ci95": [
+            0.19875776397515527,
+            0.2826086956521739
+          ]
+        },
+        "invalid_format": {
+          "clusters": 46,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid_incorrect": {
+          "clusters": 46,
+          "ci95": [
+            0.7158385093167702,
+            0.8027950310559007
+          ]
+        },
+        "all_selected_rules_consistent": {
+          "clusters": 46,
+          "ci95": [
+            0.19875776397515527,
+            0.2826086956521739
+          ]
+        },
+        "exact/candidates-1": {
+          "clusters": 46,
+          "ci95": [
+            0.19875776397515527,
+            0.2841614906832298
+          ]
+        },
+        "exact/control": {
+          "clusters": 7,
+          "ci95": [
+            0.12244897959183673,
+            0.4489795918367347
+          ]
+        },
+        "precision_macro_set": {
+          "clusters": 46,
+          "ci95": [
+            0.1972049689440994,
+            0.2826086956521739
+          ]
+        },
+        "recall_macro_set": {
+          "clusters": 46,
+          "ci95": [
+            0.1972049689440994,
+            0.2826086956521739
+          ]
+        },
+        "exact/member-0": {
+          "clusters": 46,
+          "ci95": [
+            0.18012422360248448,
+            0.2981366459627329
+          ]
+        },
+        "exact/R7": {
+          "clusters": 13,
+          "ci95": [
+            0.3516483516483517,
+            0.4642857142857143
+          ]
+        },
+        "exact/member-1": {
+          "clusters": 46,
+          "ci95": [
+            0.19875776397515527,
+            0.2950310559006211
+          ]
+        },
+        "exact/R4": {
+          "clusters": 13,
+          "ci95": [
+            0.14285714285714285,
+            0.3163265306122449
+          ]
+        },
+        "exact/R5": {
+          "clusters": 13,
+          "ci95": [
+            0.06593406593406594,
+            0.13333333333333333
+          ]
+        },
+        "exact/R6": {
+          "clusters": 13,
+          "ci95": [
+            0.0,
+            0.06593406593406594
+          ]
+        },
+        "exact/R1": {
+          "clusters": 11,
+          "ci95": [
+            0.33766233766233766,
+            0.5454545454545454
+          ]
+        },
+        "exact/R2": {
+          "clusters": 11,
+          "ci95": [
+            0.11688311688311688,
+            0.3469387755102041
+          ]
+        },
+        "exact/R3": {
+          "clusters": 11,
+          "ci95": [
+            0.22448979591836735,
+            0.2857142857142857
+          ]
+        },
+        "exact/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.17006802721088435,
+            0.2789115646258503
+          ]
+        },
+        "exact/context": {
+          "clusters": 18,
+          "ci95": [
+            0.17857142857142858,
+            0.3055555555555556
+          ]
+        },
+        "recall/R1": {
+          "clusters": 11,
+          "ci95": [
+            0.33766233766233766,
+            0.5476190476190477
+          ]
+        },
+        "precision/R1": {
+          "clusters": 46,
+          "ci95": [
+            0.12408759124087591,
+            0.3921688920967158
+          ]
+        },
+        "recall/R2": {
+          "clusters": 11,
+          "ci95": [
+            0.11688311688311688,
+            0.3469387755102041
+          ]
+        },
+        "precision/R2": {
+          "clusters": 32,
+          "ci95": [
+            0.08247119466343238,
+            0.41335714285714253
+          ]
+        },
+        "recall/R3": {
+          "clusters": 11,
+          "ci95": [
+            0.22448979591836735,
+            0.2857142857142857
+          ]
+        },
+        "precision/R3": {
+          "clusters": 38,
+          "ci95": [
+            0.1276595744680851,
+            0.3516483516483517
+          ]
+        },
+        "recall/R4": {
+          "clusters": 13,
+          "ci95": [
+            0.14285714285714285,
+            0.3163265306122449
+          ]
+        },
+        "precision/R4": {
+          "clusters": 36,
+          "ci95": [
+            0.10309278350515463,
+            0.36046511627906974
+          ]
+        },
+        "recall/R5": {
+          "clusters": 13,
+          "ci95": [
+            0.06593406593406594,
+            0.13333333333333333
+          ]
+        },
+        "precision/R5": {
+          "clusters": 20,
+          "ci95": [
+            0.17857142857142858,
+            0.6363636363636364
+          ]
+        },
+        "recall/R6": {
+          "clusters": 13,
+          "ci95": [
+            0.0,
+            0.06593406593406594
+          ]
+        },
+        "precision/R6": {
+          "clusters": 7,
+          "ci95": [
+            0.08333333333333333,
+            0.5454545454545454
+          ]
+        },
+        "recall/R7": {
+          "clusters": 13,
+          "ci95": [
+            0.3516483516483517,
+            0.4642857142857143
+          ]
+        },
+        "precision/R7": {
+          "clusters": 45,
+          "ci95": [
+            0.11834319526627218,
+            0.32335403819227215
+          ]
+        },
+        "order_agreement": {
+          "clusters": 46,
+          "ci95": [
+            0.1873706004140787,
+            0.23448498964803294
+          ]
+        },
+        "both_correct/control": {
+          "clusters": 7,
+          "ci95": [
+            0.12244897959183673,
+            0.4489795918367347
+          ]
+        },
+        "incorrect_switch/control": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "both_correct/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.013605442176870748,
+            0.061224489795918366
+          ]
+        },
+        "correct_switch/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.006802721088435374,
+            0.061224489795918366
+          ]
+        },
+        "any_switch/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.25170068027210885,
+            0.4489795918367347
+          ]
+        },
+        "both_correct/context": {
+          "clusters": 18,
+          "ci95": [
+            0.023809523809523808,
+            0.10317460317460317
+          ]
+        },
+        "correct_switch/context": {
+          "clusters": 18,
+          "ci95": [
+            0.023809523809523808,
+            0.10317460317460317
+          ]
+        },
+        "any_switch/context": {
+          "clusters": 18,
+          "ci95": [
+            0.5079365079365079,
+            0.7380952380952381
+          ]
+        }
+      },
+      "response_counts": {
+        "valid_correct": 155,
+        "valid_incorrect": 489,
+        "invalid_format": 0
+      }
+    },
+    "single_image": {
+      "sets": 92,
+      "groups": 46,
+      "presentations": 92,
+      "rates": {
+        "exact": 0.16304347826086957,
+        "invalid_format": 0.0,
+        "valid_incorrect": 0.8369565217391305,
+        "all_selected_rules_consistent": 0.16304347826086957,
+        "exact/candidates-1": 0.16304347826086957,
+        "exact/control": 0.2857142857142857,
+        "precision_macro_set": 0.16304347826086957,
+        "recall_macro_set": 0.16304347826086957,
+        "exact/member-0": 0.2608695652173913,
+        "exact/R7": 0.0,
+        "exact/member-1": 0.06521739130434782,
+        "exact/R4": 0.0,
+        "exact/R5": 0.0,
+        "exact/R6": 0.0,
+        "exact/R1": 1.0,
+        "exact/R2": 0.16666666666666666,
+        "exact/R3": 0.08333333333333333,
+        "exact/replacement": 0.16666666666666666,
+        "exact/context": 0.1111111111111111,
+        "recall/R1": 1.0,
+        "precision/R1": 0.15789473684210525,
+        "recall/R2": 0.16666666666666666,
+        "precision/R2": 0.25,
+        "recall/R3": 0.08333333333333333,
+        "precision/R3": 0.125,
+        "recall/R4": 0.0,
+        "recall/R5": 0.0,
+        "recall/R6": 0.0,
+        "recall/R7": 0.0,
+        "both_correct/control": 0.2857142857142857,
+        "incorrect_switch/control": 0.0,
+        "both_correct/replacement": 0.0,
+        "correct_switch/replacement": 0.0,
+        "any_switch/replacement": 0.09523809523809523,
+        "both_correct/context": 0.0,
+        "correct_switch/context": 0.0,
+        "any_switch/context": 0.0
+      },
+      "denominators": {
+        "exact": 92,
+        "invalid_format": 92,
+        "valid_incorrect": 92,
+        "all_selected_rules_consistent": 92,
+        "exact/candidates-1": 92,
+        "exact/control": 14,
+        "precision_macro_set": 92,
+        "recall_macro_set": 92,
+        "exact/member-0": 46,
+        "exact/R7": 14,
+        "exact/member-1": 46,
+        "exact/R4": 14,
+        "exact/R5": 14,
+        "exact/R6": 14,
+        "exact/R1": 12,
+        "exact/R2": 12,
+        "exact/R3": 12,
+        "exact/replacement": 42,
+        "exact/context": 36,
+        "recall/R1": 12,
+        "precision/R1": 76,
+        "recall/R2": 12,
+        "precision/R2": 8,
+        "recall/R3": 12,
+        "precision/R3": 8,
+        "recall/R4": 14,
+        "recall/R5": 14,
+        "recall/R6": 14,
+        "recall/R7": 14,
+        "both_correct/control": 7,
+        "incorrect_switch/control": 7,
+        "both_correct/replacement": 21,
+        "correct_switch/replacement": 21,
+        "any_switch/replacement": 21,
+        "both_correct/context": 18,
+        "correct_switch/context": 18,
+        "any_switch/context": 18
+      },
+      "cluster_intervals": {
+        "exact": {
+          "clusters": 46,
+          "ci95": [
+            0.08695652173913043,
+            0.25
+          ]
+        },
+        "invalid_format": {
+          "clusters": 46,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid_incorrect": {
+          "clusters": 46,
+          "ci95": [
+            0.75,
+            0.9130434782608695
+          ]
+        },
+        "all_selected_rules_consistent": {
+          "clusters": 46,
+          "ci95": [
+            0.08695652173913043,
+            0.25
+          ]
+        },
+        "exact/candidates-1": {
+          "clusters": 46,
+          "ci95": [
+            0.08695652173913043,
+            0.25
+          ]
+        },
+        "exact/control": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.7142857142857143
+          ]
+        },
+        "precision_macro_set": {
+          "clusters": 46,
+          "ci95": [
+            0.08695652173913043,
+            0.25
+          ]
+        },
+        "recall_macro_set": {
+          "clusters": 46,
+          "ci95": [
+            0.08695652173913043,
+            0.25
+          ]
+        },
+        "exact/member-0": {
+          "clusters": 46,
+          "ci95": [
+            0.13043478260869565,
+            0.391304347826087
+          ]
+        },
+        "exact/R7": {
+          "clusters": 13,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/member-1": {
+          "clusters": 46,
+          "ci95": [
+            0.0,
+            0.15217391304347827
+          ]
+        },
+        "exact/R4": {
+          "clusters": 13,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/R5": {
+          "clusters": 13,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/R6": {
+          "clusters": 13,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact/R1": {
+          "clusters": 11,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "exact/R2": {
+          "clusters": 11,
+          "ci95": [
+            0.0,
+            0.42857142857142855
+          ]
+        },
+        "exact/R3": {
+          "clusters": 11,
+          "ci95": [
+            0.0,
+            0.2727272727272727
+          ]
+        },
+        "exact/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.07142857142857142,
+            0.2619047619047619
+          ]
+        },
+        "exact/context": {
+          "clusters": 18,
+          "ci95": [
+            0.027777777777777776,
+            0.2222222222222222
+          ]
+        },
+        "recall/R1": {
+          "clusters": 11,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "precision/R1": {
+          "clusters": 39,
+          "ci95": [
+            0.07894736842105263,
+            0.24358974358974358
+          ]
+        },
+        "recall/R2": {
+          "clusters": 11,
+          "ci95": [
+            0.0,
+            0.42857142857142855
+          ]
+        },
+        "precision/R2": {
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.6666666666666666
+          ]
+        },
+        "recall/R3": {
+          "clusters": 11,
+          "ci95": [
+            0.0,
+            0.2727272727272727
+          ]
+        },
+        "precision/R3": {
+          "clusters": 4,
+          "ci95": [
+            0.0,
+            0.375
+          ]
+        },
+        "recall/R4": {
+          "clusters": 13,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall/R5": {
+          "clusters": 13,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall/R6": {
+          "clusters": 13,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall/R7": {
+          "clusters": 13,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "both_correct/control": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.7142857142857143
+          ]
+        },
+        "incorrect_switch/control": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "both_correct/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "correct_switch/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "any_switch/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.0,
+            0.23809523809523808
+          ]
+        },
+        "both_correct/context": {
+          "clusters": 18,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "correct_switch/context": {
+          "clusters": 18,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "any_switch/context": {
+          "clusters": 18,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "response_counts": {
+        "valid_correct": 15,
+        "valid_incorrect": 77,
+        "invalid_format": 0
+      }
+    },
+    "marginal_frequency": {
+      "sets": 92,
+      "groups": 46,
+      "presentations": 92,
+      "rates": {
+        "exact": 0.8260869565217391,
+        "invalid_format": 0.0,
+        "valid_incorrect": 0.17391304347826086,
+        "all_selected_rules_consistent": 0.8260869565217391,
+        "exact/candidates-1": 0.8260869565217391,
+        "exact/control": 1.0,
+        "precision_macro_set": 0.8260869565217391,
+        "recall_macro_set": 0.8260869565217391,
+        "exact/member-0": 0.8260869565217391,
+        "exact/R7": 0.21428571428571427,
+        "exact/member-1": 0.8260869565217391,
+        "exact/R4": 1.0,
+        "exact/R5": 0.7857142857142857,
+        "exact/R6": 0.8571428571428571,
+        "exact/R1": 1.0,
+        "exact/R2": 1.0,
+        "exact/R3": 1.0,
+        "exact/replacement": 0.8333333333333334,
+        "exact/context": 0.75,
+        "recall/R1": 1.0,
+        "precision/R1": 1.0,
+        "recall/R2": 1.0,
+        "precision/R2": 1.0,
+        "recall/R3": 1.0,
+        "precision/R3": 1.0,
+        "recall/R4": 1.0,
+        "precision/R4": 0.5185185185185185,
+        "recall/R5": 0.7857142857142857,
+        "precision/R5": 0.7857142857142857,
+        "recall/R6": 0.8571428571428571,
+        "precision/R6": 1.0,
+        "recall/R7": 0.21428571428571427,
+        "precision/R7": 1.0,
+        "both_correct/control": 1.0,
+        "incorrect_switch/control": 0.0,
+        "both_correct/replacement": 0.6666666666666666,
+        "correct_switch/replacement": 0.6666666666666666,
+        "any_switch/replacement": 0.9523809523809523,
+        "both_correct/context": 0.5,
+        "correct_switch/context": 0.5,
+        "any_switch/context": 0.9444444444444444
+      },
+      "denominators": {
+        "exact": 92,
+        "invalid_format": 92,
+        "valid_incorrect": 92,
+        "all_selected_rules_consistent": 92,
+        "exact/candidates-1": 92,
+        "exact/control": 14,
+        "precision_macro_set": 92,
+        "recall_macro_set": 92,
+        "exact/member-0": 46,
+        "exact/R7": 14,
+        "exact/member-1": 46,
+        "exact/R4": 14,
+        "exact/R5": 14,
+        "exact/R6": 14,
+        "exact/R1": 12,
+        "exact/R2": 12,
+        "exact/R3": 12,
+        "exact/replacement": 42,
+        "exact/context": 36,
+        "recall/R1": 12,
+        "precision/R1": 12,
+        "recall/R2": 12,
+        "precision/R2": 12,
+        "recall/R3": 12,
+        "precision/R3": 12,
+        "recall/R4": 14,
+        "precision/R4": 27,
+        "recall/R5": 14,
+        "precision/R5": 14,
+        "recall/R6": 14,
+        "precision/R6": 12,
+        "recall/R7": 14,
+        "precision/R7": 3,
+        "both_correct/control": 7,
+        "incorrect_switch/control": 7,
+        "both_correct/replacement": 21,
+        "correct_switch/replacement": 21,
+        "any_switch/replacement": 21,
+        "both_correct/context": 18,
+        "correct_switch/context": 18,
+        "any_switch/context": 18
+      },
+      "cluster_intervals": {
+        "exact": {
+          "clusters": 46,
+          "ci95": [
+            0.7608695652173914,
+            0.8913043478260869
+          ]
+        },
+        "invalid_format": {
+          "clusters": 46,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid_incorrect": {
+          "clusters": 46,
+          "ci95": [
+            0.10869565217391304,
+            0.2391304347826087
+          ]
+        },
+        "all_selected_rules_consistent": {
+          "clusters": 46,
+          "ci95": [
+            0.7608695652173914,
+            0.8913043478260869
+          ]
+        },
+        "exact/candidates-1": {
+          "clusters": 46,
+          "ci95": [
+            0.7608695652173914,
+            0.8913043478260869
+          ]
+        },
+        "exact/control": {
+          "clusters": 7,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "precision_macro_set": {
+          "clusters": 46,
+          "ci95": [
+            0.7608695652173914,
+            0.8913043478260869
+          ]
+        },
+        "recall_macro_set": {
+          "clusters": 46,
+          "ci95": [
+            0.7608695652173914,
+            0.8913043478260869
+          ]
+        },
+        "exact/member-0": {
+          "clusters": 46,
+          "ci95": [
+            0.717391304347826,
+            0.9347826086956522
+          ]
+        },
+        "exact/R7": {
+          "clusters": 13,
+          "ci95": [
+            0.0,
+            0.47058823529411764
+          ]
+        },
+        "exact/member-1": {
+          "clusters": 46,
+          "ci95": [
+            0.717391304347826,
+            0.9347826086956522
+          ]
+        },
+        "exact/R4": {
+          "clusters": 13,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "exact/R5": {
+          "clusters": 13,
+          "ci95": [
+            0.5384615384615384,
+            1.0
+          ]
+        },
+        "exact/R6": {
+          "clusters": 13,
+          "ci95": [
+            0.6421703296703299,
+            1.0
+          ]
+        },
+        "exact/R1": {
+          "clusters": 11,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "exact/R2": {
+          "clusters": 11,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "exact/R3": {
+          "clusters": 11,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "exact/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.7380952380952381,
+            0.9285714285714286
+          ]
+        },
+        "exact/context": {
+          "clusters": 18,
+          "ci95": [
+            0.6388888888888888,
+            0.8611111111111112
+          ]
+        },
+        "recall/R1": {
+          "clusters": 11,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "precision/R1": {
+          "clusters": 11,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "recall/R2": {
+          "clusters": 11,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "precision/R2": {
+          "clusters": 11,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "recall/R3": {
+          "clusters": 11,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "precision/R3": {
+          "clusters": 11,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "recall/R4": {
+          "clusters": 13,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "precision/R4": {
+          "clusters": 24,
+          "ci95": [
+            0.3333333333333333,
+            0.7037037037037037
+          ]
+        },
+        "recall/R5": {
+          "clusters": 13,
+          "ci95": [
+            0.5384615384615384,
+            1.0
+          ]
+        },
+        "precision/R5": {
+          "clusters": 13,
+          "ci95": [
+            0.5384615384615384,
+            1.0
+          ]
+        },
+        "recall/R6": {
+          "clusters": 13,
+          "ci95": [
+            0.6428571428571429,
+            1.0
+          ]
+        },
+        "precision/R6": {
+          "clusters": 11,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "recall/R7": {
+          "clusters": 13,
+          "ci95": [
+            0.0,
+            0.47058823529411764
+          ]
+        },
+        "precision/R7": {
+          "clusters": 2,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "both_correct/control": {
+          "clusters": 7,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "incorrect_switch/control": {
+          "clusters": 7,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "both_correct/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.47619047619047616,
+            0.8571428571428571
+          ]
+        },
+        "correct_switch/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.47619047619047616,
+            0.8571428571428571
+          ]
+        },
+        "any_switch/replacement": {
+          "clusters": 21,
+          "ci95": [
+            0.8571428571428571,
+            1.0
+          ]
+        },
+        "both_correct/context": {
+          "clusters": 18,
+          "ci95": [
+            0.2777777777777778,
+            0.7222222222222222
+          ]
+        },
+        "correct_switch/context": {
+          "clusters": 18,
+          "ci95": [
+            0.2777777777777778,
+            0.7222222222222222
+          ]
+        },
+        "any_switch/context": {
+          "clusters": 18,
+          "ci95": [
+            0.8333333333333334,
+            1.0
+          ]
+        }
+      },
+      "response_counts": {
+        "valid_correct": 76,
+        "valid_incorrect": 16,
+        "invalid_format": 0
+      }
+    }
+  },
+  "paired_differences": {
+    "lora-minus-pretrained/visual": {
+      "groups": 46,
+      "mean": 0.11645962732919254,
+      "improved": 27,
+      "tied": 5,
+      "declined": 14,
+      "ci95": [
+        0.046583850931677016,
+        0.18478260869565216
+      ]
+    },
+    "lora-minus-pretrained/symbolic": {
+      "groups": 46,
+      "mean": 0.09472049689440994,
+      "improved": 33,
+      "tied": 7,
+      "declined": 6,
+      "ci95": [
+        0.06055900621118014,
+        0.12888198757763975
+      ]
+    },
+    "symbolic-minus-visual/pretrained": {
+      "groups": 46,
+      "mean": -0.004658385093167702,
+      "improved": 18,
+      "tied": 12,
+      "declined": 16,
+      "ci95": [
+        -0.041925465838509306,
+        0.02950310559006211
+      ]
+    },
+    "symbolic-minus-visual/lora": {
+      "groups": 46,
+      "mean": -0.026397515527950315,
+      "improved": 19,
+      "tied": 6,
+      "declined": 21,
+      "ci95": [
+        -0.10403726708074536,
+        0.05124223602484472
+      ]
+    }
+  },
+  "uncertainty": {
+    "method": "95% percentile cluster bootstrap",
+    "draws": 5000,
+    "seed": 2026,
+    "unit": "matched pair"
+  }
+}
