@@ -1,0 +1,6 @@
+__pycache__/
+data/clean/
+data/distractors/
+results/
+*.zip
+

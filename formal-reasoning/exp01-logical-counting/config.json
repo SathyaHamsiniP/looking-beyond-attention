@@ -1,0 +1,21 @@
+{
+  "scene_seed": 20261213,
+  "question_seed": 51729,
+  "images_per_truth": 40,
+  "sets": 20,
+  "images_per_set": 6,
+  "control_per_truth": 8,
+  "render": {
+    "width": 448,
+    "height": 320,
+    "samples": 2,
+    "camera_jitter": 0.5,
+    "light_jitter": 1
+  },
+  "model": {
+    "id": "Qwen/Qwen3.5-4B",
+    "revision": "bbaaae1f57d79c7bf696d619ffbbb0c2c8e5ef98",
+    "transformers": "5.7.0",
+    "max_new_tokens": 16
+  }
+}

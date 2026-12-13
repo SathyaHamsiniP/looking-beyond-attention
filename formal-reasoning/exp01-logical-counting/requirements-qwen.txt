@@ -1,0 +1,4 @@
+transformers==5.7.0
+accelerate==1.7.0
+# Use the matching torch and torchvision preinstalled with the Colab CUDA runtime.
+
