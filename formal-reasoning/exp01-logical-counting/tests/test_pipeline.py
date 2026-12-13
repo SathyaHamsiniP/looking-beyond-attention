@@ -21,7 +21,7 @@ class FakeModel:
         self.number = 0
 
     def __call__(self, prompt, paths):
-        assert paths and all(path.is_file() for path in paths)
+        assert all(path.is_file() for path in paths)
         self.number += 1
         response = "I think 2." if self.number % 4 == 0 else "2"
         return {"raw_response": response, "image_grid_thw": [[1, 4, 4]] * len(paths)}
@@ -33,7 +33,7 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(counts(["11", "01", "00", "10", "10", "11"]),
                          dict(zip(TABLE, [2, 5, 3, 4, 1, 3, 4])))
         self.assertEqual(parse_response(" 0\n", "clean"), 0)
-        for value in ("0.", "1 or 2", "07", "7", "-1", "６"):
+        for value in ("0.", "1 or 2", "07", "7", "-1", "ï¼–"):
             self.assertIsNone(parse_response(value, "clean"))
         self.assertEqual(parse_response("Yes", "clean_single"), "yes")
         self.assertIsNone(parse_response("Yes.", "clean_single"))
@@ -59,6 +59,10 @@ class Pipeline(unittest.TestCase):
             evaluate(fake, data, out, ["distractors"], limit=7)
             rows = [json.loads(line) for line in (out / "distractors.jsonl").read_text().splitlines()]
             self.assertEqual(len(rows), 7)
+            evaluate(fake, data, out, ["text"], limit=1)
+            text = json.loads((out / "text.jsonl").read_text().splitlines()[0])
+            self.assertEqual(text["image_grid_thw"], [])
+            self.assertTrue(text["prompt"].startswith("Image 1: A="))
             analyse(out, data)
             metrics = read(out / "metrics" / "summary.json")
             self.assertEqual(metrics["paired"]["n_sets"], 1)

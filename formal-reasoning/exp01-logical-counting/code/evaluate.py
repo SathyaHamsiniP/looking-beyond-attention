@@ -92,9 +92,9 @@ class Qwen:
             raise RuntimeError("The pinned Qwen chat template did not explicitly close the thinking block.")
         if rendered.count("<|image_pad|>") != len(images):
             raise RuntimeError("The rendered chat template lost image placeholders.")
-        # The processor receives the images directly, in manifest order.
-        arguments = {"images": images} if images else {}
-        batch = self.processor(text=[rendered], return_tensors="pt", add_special_tokens=False, **arguments)
+        batch = self.processor.apply_chat_template(
+            messages, tokenize=True, return_dict=True, return_tensors="pt", **template_args
+        )
         grid = batch.get("image_grid_thw")
         grid_rows = [] if grid is None else grid.tolist()
         if len(grid_rows) != len(images) or (images and batch.get("pixel_values") is None):
@@ -103,10 +103,13 @@ class Qwen:
         with self.torch.inference_mode():
             generated = self.model.generate(**batch, generation_config=self.generation)
         ids = generated[0, batch.input_ids.shape[1]:].tolist()
-        options = {"clean_up_tokenization_spaces": False}
+        eos = self.generation.eos_token_id
+        terminal_tokens = {eos} if isinstance(eos, int) else set(eos or ())
+        response_ids = ids[:-1] if ids and ids[-1] in terminal_tokens else ids
+        options = {"skip_special_tokens": False, "clean_up_tokenization_spaces": False}
         return {
-            "raw_response": self.processor.decode(ids, skip_special_tokens=True, **options),
-            "raw_with_special_tokens": self.processor.decode(ids, skip_special_tokens=False, **options),
+            "raw_response": self.processor.decode(response_ids, **options),
+            "raw_with_special_tokens": self.processor.decode(ids, **options),
             "generated_token_ids": ids, "image_grid_thw": grid_rows, "rendered_template": rendered,
         }
 
@@ -114,7 +117,7 @@ class Qwen:
 def evaluate(model, data, output, conditions, limit=None):
     manifest_path = data / "evaluation_manifest.json"
     manifest = read(manifest_path)
-    metadata = dict(model.metadata, manifest_sha256=digest(manifest_path.read_bytes()),
+    metadata = dict(model.metadata, evaluator_sha256=digest(Path(__file__).read_bytes()), manifest_sha256=digest(manifest_path.read_bytes()),
                     scenes_sha256=digest((data / "scenes.json").read_bytes()))
     metadata = json.loads(json.dumps(metadata))
     meta_path = output / "run.json"
